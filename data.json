@@ -6761,123 +6761,6 @@
         }
       ]
     },
-    "tech:swarm-robotics-warehousing-51217fa9-2315-4c51-8d40-1078ad5753cd": {
-      "level": 8,
-      "explainer": "swarm-robotics-warehousing",
-      "explainer_text": {
-        "headline": "Each warehouse robot decides for itself, using what it senses and what its peers share.",
-        "caption": "With no central controller, one failed robot does not halt the work of the others."
-      },
-      "description": [
-        "Swarm robotics in warehousing represents a shift to decentralized networks of autonomous mobile robots (AMRs) coordinating via local interactions and simple behavioral rules, inspired by natural systems. Unlike centralized systems, individual robots make decisions based on their environment and peer communication, offering resilience against single points of failure and inherent scalability. Robots are equipped with sensors, communication modules, and manipulation capabilities, sharing status and location to enable self-organization and adaptation without top-down control.",
-        "This approach addresses the inflexibility and vulnerability of traditional automation. Fixed systems struggle with demand fluctuations, whereas swarm systems can easily scale by adding robots. Their distributed intelligence ensures that individual robot failures do not halt operations. This redundancy is critical for high-volume logistics. Furthermore, swarm systems enable more efficient space utilization through dynamic path optimization and collaborative task execution, such as handling oversized items or managing peak demand.",
-        "Early deployments in e-commerce fulfillment and third-party logistics facilities have validated swarm robotics for warehouse operations, with pilot programs scaling to hundreds or thousands of units. The technology excels in goods-to-person picking, reducing worker travel time and increasing fulfillment rates. Advancements in AI/ML are enhancing swarm capabilities in demand prediction, inventory optimization, and complex multi-robot task coordination, moving towards fully autonomous distribution centers."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1989-06",
-          "event": "Beni and Wang presented 'Swarm Intelligence in Cellular Robotic Systems' at the NATO Advanced Workshop on Robots and Biological Systems. It coined the term for decentralised robot groups.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Gerardo_Beni",
-            "title": "Gerardo Beni"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1999",
-          "event": "Holland and Melhuish showed a group of physical robots that clustered and sorted two types of objects (Frisbees) by stigmergy. The robots had no central control, no memory and no spatial orientation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pubmed.ncbi.nlm.nih.gov/10633575/",
-            "title": "Stigmergy, self-organization, and sorting in collective robotics (Artificial Life 5(2), 1999)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2011-06-22",
-          "event": "KIT's Institute for Material Handling and Logistics reported pre-series models of KARIS. KARIS is a small-scale autonomous redundant intralogistics system: transport units that work alone or as a swarm, with 60 to 70 units controllable over WLAN.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.verkehrsrundschau.de/nachrichten/lager-umschlag/mal-einzelkaempfer-mal-gruppenteil-3010185",
-            "title": "Mal Einzelkämpfer, mal Gruppenteil"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2012-03-01",
-          "event": "Fraunhofer IML and Dematic ran a swarm of 50 Multishuttle Move vehicles without a central controller in a 1,000 m² replica warehouse hall (600 carrier slots, 8 picking stations). Vehicles allocated jobs over WLAN with ant algorithms.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.fraunhofer.de/en/press/research-news/2012/march/swarming-and-transporting.html",
-            "title": "Swarming and transporting"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2022-09",
-          "event": "DPD Germany tested KION/Fraunhofer IML LoadRunner swarm vehicles for two weeks in live parcel sorting at its Cologne-Porz depot.",
-          "confidence": "high",
-          "source": {
-            "url": "https://logistik-heute.de/news/autonomer-roboterschwarm-dpd-erprobt-loadrunner-im-sortier-realbetrieb-38209.html",
-            "title": "Autonomer Roboterschwarm: DPD erprobt LoadRunner im Sortier-Realbetrieb"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2011,
-          "statement": "Swarm robotics becomes mainstream from 2025 onward (open-ended band)",
-          "verdict": null,
-          "about": {
-            "title": "Swarm robotics",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2011-099"
-        },
-        {
-          "year": 2012,
-          "statement": "Swarm robotics becomes mainstream around 2031",
-          "verdict": null,
-          "about": {
-            "title": "Swarm robotics",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2012-099"
-        },
-        {
-          "year": 2018,
-          "statement": "Robotic Swarm reaches widespread global use around 2033",
-          "verdict": null,
-          "about": {
-            "title": "Swarm robotics",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-050"
-        },
-        {
-          "year": 2022,
-          "statement": "Autonomous robot swarms are coordinated and distributed to perform complex tasks with the benefit of herd dynamics.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Autonomous Robot Swarms",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-347"
-        },
-        {
-          "year": 2023,
-          "statement": "Autonomous robot swarms work together to efficiently accomplish a variety of tasks.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Swarm Efficiency",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-395"
-        }
-      ]
-    },
     "tech:blockchain-traceability-platforms-d9bcc011-2b5e-405c-a47b-1a4c6520cacd": {
       "level": 8,
       "explainer": "blockchain-traceability-platforms",
@@ -7092,70 +6975,197 @@
         }
       ]
     },
-    "tech:decentralized-product-passports-for-garment-traceability-27a3d4ec-c42b-47ca-9183-c4d56a121384": {
-      "level": 7,
-      "explainer": "decentralized-product-passports-for-garment-traceability",
+    "tech:swarm-robotics-warehousing-51217fa9-2315-4c51-8d40-1078ad5753cd": {
+      "level": 8,
+      "explainer": "swarm-robotics-warehousing",
       "explainer_text": {
-        "headline": "Each step in a garment's life adds a linked record to a shared, distributed ledger.",
-        "caption": "The history resists tampering, so authorized parties can check authenticity and sustainability claims against it."
+        "headline": "Each warehouse robot decides for itself, using what it senses and what its peers share.",
+        "caption": "With no central controller, one failed robot does not halt the work of the others."
       },
       "description": [
-        "Decentralized product passports leverage blockchain or distributed ledger technology to create secure, digital identities for garments. These immutable records detail a product's entire lifecycle, from sourcing raw materials through manufacturing, distribution, and ownership changes. Cryptographically secured and distributed, these digital passports are resistant to tampering and accessible to authorized parties.",
-        "This technology is crucial for verifying supply chain transparency and product authenticity, addressing issues like counterfeiting and opaque practices prevalent in the fashion industry. By offering verifiable data, decentralized passports empower consumers to confirm sustainability and ethical production claims. They also support circular economy models by tracking items through resale and recycling processes. The upcoming EU Digital Product Passport regulation for textiles, effective in 2026, is a significant catalyst for industry-wide adoption.",
-        "While essential for brands demonstrating ethical and sustainable commitments and for informed consumer choices, implementation faces hurdles. These include the complexity of data input, the necessity for full supply chain participation, and concerns regarding data privacy and access. As these challenges are overcome and regulatory mandates take effect, decentralized product passports are poised to fundamentally alter how fashion products are tracked, validated, and valued throughout their existence."
+        "Swarm robotics in warehousing represents a shift to decentralized networks of autonomous mobile robots (AMRs) coordinating via local interactions and simple behavioral rules, inspired by natural systems. Unlike centralized systems, individual robots make decisions based on their environment and peer communication, offering resilience against single points of failure and inherent scalability. Robots are equipped with sensors, communication modules, and manipulation capabilities, sharing status and location to enable self-organization and adaptation without top-down control.",
+        "This approach addresses the inflexibility and vulnerability of traditional automation. Fixed systems struggle with demand fluctuations, whereas swarm systems can easily scale by adding robots. Their distributed intelligence ensures that individual robot failures do not halt operations. This redundancy is critical for high-volume logistics. Furthermore, swarm systems enable more efficient space utilization through dynamic path optimization and collaborative task execution, such as handling oversized items or managing peak demand.",
+        "Early deployments in e-commerce fulfillment and third-party logistics facilities have validated swarm robotics for warehouse operations, with pilot programs scaling to hundreds or thousands of units. The technology excels in goods-to-person picking, reducing worker travel time and increasing fulfillment rates. Advancements in AI/ML are enhancing swarm capabilities in demand prediction, inventory optimization, and complex multi-robot task coordination, moving towards fully autonomous distribution centers."
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "2015",
-          "event": "Project Provenance published a whitepaper proposing blockchain-based digital 'passports' for physical products to prove authenticity and origin, with examples including fabric and jeans.",
+          "level": 1,
+          "reached_on": "1989-06",
+          "event": "Beni and Wang presented 'Swarm Intelligence in Cellular Robotic Systems' at the NATO Advanced Workshop on Robots and Biological Systems. It coined the term for decentralised robot groups.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.provenance.org/whitepaper",
-            "title": "Provenance whitepaper (Thought Leadership)"
+            "url": "https://en.wikipedia.org/wiki/Gerardo_Beni",
+            "title": "Gerardo Beni"
           }
         },
         {
-          "level": 5,
-          "reached_on": "2016-10-18",
-          "event": "Babyghost and VeChain showed 20 garment looks with embedded NFC chips holding keys checked against the blockchain, plus 80 tagged handbags, at Shanghai Fashion Week.",
+          "level": 3,
+          "reached_on": "1999",
+          "event": "Holland and Melhuish showed a group of physical robots that clustered and sorted two types of objects (Frisbees) by stigmergy. The robots had no central control, no memory and no spatial orientation.",
           "confidence": "medium",
           "source": {
-            "url": "https://bitcoinmagazine.com/culture/babyghost-and-vechain-fashion-on-the-blockchain-1476807653",
-            "title": "Babyghost and VeChain: Fashion on the Blockchain"
+            "url": "https://pubmed.ncbi.nlm.nih.gov/10633575/",
+            "title": "Stigmergy, self-organization, and sorting in collective robotics (Artificial Life 5(2), 1999)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2011-06-22",
+          "event": "KIT's Institute for Material Handling and Logistics reported pre-series models of KARIS. KARIS is a small-scale autonomous redundant intralogistics system: transport units that work alone or as a swarm, with 60 to 70 units controllable over WLAN.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.verkehrsrundschau.de/nachrichten/lager-umschlag/mal-einzelkaempfer-mal-gruppenteil-3010185",
+            "title": "Mal Einzelkämpfer, mal Gruppenteil"
           }
         },
         {
           "level": 6,
-          "reached_on": "2017-05-11",
-          "event": "Provenance and designer Martine Jarlgaard showed a garment with a blockchain token and QR/NFC label tracing it from farm to finished item at the Copenhagen Fashion Summit.",
-          "confidence": "high",
+          "reached_on": "2012-03-01",
+          "event": "Fraunhofer IML and Dematic ran a swarm of 50 Multishuttle Move vehicles without a central controller in a 1,000 m² replica warehouse hall (600 carrier slots, 8 picking stations). Vehicles allocated jobs over WLAN with ant algorithms.",
+          "confidence": "medium",
           "source": {
-            "url": "https://cointelegraph.com/news/blockchain-startup-teams-up-with-london-designer-to-transform-fashion-industry",
-            "title": "Blockchain startup teams up with London designer to transform fashion industry"
+            "url": "https://www.fraunhofer.de/en/press/research-news/2012/march/swarming-and-transporting.html",
+            "title": "Swarming and transporting"
           }
         },
         {
           "level": 7,
-          "reached_on": "2019-09-05",
-          "event": "Lenzing, TextileGenesis, WWF and Hong Kong brand Chicks ran a pilot following 49 garment SKUs (about 25,000 pieces) from fibre to retail, using blockchain fibrecoins. Shoppers could scan a barcode at the point of sale.",
-          "confidence": "medium",
+          "reached_on": "2022-09",
+          "event": "DPD Germany tested KION/Fraunhofer IML LoadRunner swarm vehicles for two weeks in live parcel sorting at its Cologne-Porz depot.",
+          "confidence": "high",
           "source": {
-            "url": "https://innovationintextiles.com/lenzing-presents-first-blockchain-pilot-project",
-            "title": "Lenzing presents first blockchain pilot project"
+            "url": "https://logistik-heute.de/news/autonomer-roboterschwarm-dpd-erprobt-loadrunner-im-sortier-realbetrieb-38209.html",
+            "title": "Autonomer Roboterschwarm: DPD erprobt LoadRunner im Sortier-Realbetrieb"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2023,
-          "statement": "Information being passed along the supply chain about processes is now documented by a new digital exchange— the digital passport.",
-          "verdict": "renamed",
+          "year": 2011,
+          "statement": "Swarm robotics becomes mainstream from 2025 onward (open-ended band)",
+          "verdict": null,
           "about": {
-            "title": "Digital Passports and Smart Contracts",
+            "title": "Swarm robotics",
             "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-567"
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2011-099"
+        },
+        {
+          "year": 2012,
+          "statement": "Swarm robotics becomes mainstream around 2031",
+          "verdict": null,
+          "about": {
+            "title": "Swarm robotics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2012-099"
+        },
+        {
+          "year": 2018,
+          "statement": "Robotic Swarm reaches widespread global use around 2033",
+          "verdict": null,
+          "about": {
+            "title": "Swarm robotics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-050"
+        },
+        {
+          "year": 2022,
+          "statement": "Autonomous robot swarms are coordinated and distributed to perform complex tasks with the benefit of herd dynamics.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Autonomous Robot Swarms",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-347"
+        },
+        {
+          "year": 2023,
+          "statement": "Autonomous robot swarms work together to efficiently accomplish a variety of tasks.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Swarm Efficiency",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-395"
+        }
+      ]
+    },
+    "tech:teleoperation-control-centers-2815a446-6543-482a-a21f-6d34d8293faf": {
+      "level": 8,
+      "explainer": "teleoperation-control-centers",
+      "explainer_text": {
+        "headline": "A remote operator suggests a way through, and the vehicle's own driving system can reject it.",
+        "caption": "One operator can oversee several autonomous vehicles and step in only when a scene such as a construction zone needs human judgment."
+      },
+      "description": [
+        "Teleoperation control centers are remote hubs where human operators monitor and intervene in autonomous vehicle fleets. These centers are crucial for addressing the limitations of current AI systems, which cannot reliably handle every driving scenario. Complex situations like construction zones, adverse weather, ambiguous traffic, and infrastructure failures still require human judgment as a fallback. Operators use interfaces displaying multiple camera feeds, LIDAR data, and predictive paths to oversee multiple vehicles simultaneously, stepping in only when necessary.",
+        "This human-in-the-loop approach allows autonomous fleets to deploy commercially, expanding service areas and operating hours. It is particularly valuable for delivery, robotaxi, and logistics applications, especially in urban environments characterized by complex traffic and unpredictable events. The role of the operator is increasingly advisory, with systems like Waymo's reporting that remote assistance provides suggestions that the autonomous driving system can reject, demonstrating a mature integration of human judgment.",
+        "Deployment has progressed beyond initial pilots, with companies like Waymo operating remote assistance at commercial scale and others establishing dedicated control facilities. These centers are evolving into comprehensive fleet management hubs, handling not only operational oversight but also routing optimization, maintenance coordination, and customer support. As of 2026, teleoperation control centers are a vital infrastructure layer for the widespread adoption of autonomous vehicles."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2015-01-09",
+          "event": "Nissan and NASA announced a five-year partnership to test proof-of-concept remote operation of autonomous vehicles at NASA Ames. The release says testing was planned for late 2015.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://usa.nissannews.com/en-US/releases/nissan-and-nasa-partner-to-jointly-develop-and-deploy-autonomous-drive-vehicles-by-end-of-year",
+            "title": "Nissan and NASA partner to jointly develop and deploy autonomous drive vehicles by end of year"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2017-12-05",
+          "event": "Phantom Auto tests its remote-driving system on a Mountain View residential street: an engineer a few blocks away steers a Lincoln MKZ around a dumpster using a wheel, pedals and camera displays.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://preview-prod.w.sfchronicle.com/news/article/Phantom-Auto-plans-remote-control-centers-for-12408046.php",
+            "title": "Phantom Auto plans remote control centers for driverless cars"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-01-06",
+          "event": "Nissan shows Seamless Autonomous Mobility at CES with a live link to its Silicon Valley research center, where a human mobility manager helps a car through unexpected situations.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://global.nissannews.com/en/releases/seamless-autonomous-mobility-sam-the-ultimate-nissan-intelligent-integration",
+            "title": "Seamless Autonomous Mobility (SAM): The Ultimate Nissan Intelligent Integration"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2026-02-17",
+          "event": "Waymo reports that remote assistance (advice the driving system can accept or reject) runs inside its paid commercial robotaxi service: about 3,000 vehicles, over 400,000 rides a week, about 70 agents on duty.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://waymo.com/blog/shorts/advice-not-control-the-role-of-remote-assistance/",
+            "title": "Advice, not control: the role of remote assistance"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "Drone Operation Centers",
+          "verdict": "persisted",
+          "about": {
+            "title": "Drone Operation Centers",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-116"
+        },
+        {
+          "year": 2020,
+          "statement": "Drone Operation Centers",
+          "verdict": "faded",
+          "about": {
+            "title": "Drone Operation Centers",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-183"
         }
       ]
     },
@@ -7323,80 +7333,70 @@
         }
       ]
     },
-    "tech:teleoperation-control-centers-2815a446-6543-482a-a21f-6d34d8293faf": {
-      "level": 8,
-      "explainer": "teleoperation-control-centers",
+    "tech:decentralized-product-passports-for-garment-traceability-27a3d4ec-c42b-47ca-9183-c4d56a121384": {
+      "level": 7,
+      "explainer": "decentralized-product-passports-for-garment-traceability",
       "explainer_text": {
-        "headline": "A remote operator suggests a way through, and the vehicle's own driving system can reject it.",
-        "caption": "One operator can oversee several autonomous vehicles and step in only when a scene such as a construction zone needs human judgment."
+        "headline": "Each step in a garment's life adds a linked record to a shared, distributed ledger.",
+        "caption": "The history resists tampering, so authorized parties can check authenticity and sustainability claims against it."
       },
       "description": [
-        "Teleoperation control centers are remote hubs where human operators monitor and intervene in autonomous vehicle fleets. These centers are crucial for addressing the limitations of current AI systems, which cannot reliably handle every driving scenario. Complex situations like construction zones, adverse weather, ambiguous traffic, and infrastructure failures still require human judgment as a fallback. Operators use interfaces displaying multiple camera feeds, LIDAR data, and predictive paths to oversee multiple vehicles simultaneously, stepping in only when necessary.",
-        "This human-in-the-loop approach allows autonomous fleets to deploy commercially, expanding service areas and operating hours. It is particularly valuable for delivery, robotaxi, and logistics applications, especially in urban environments characterized by complex traffic and unpredictable events. The role of the operator is increasingly advisory, with systems like Waymo's reporting that remote assistance provides suggestions that the autonomous driving system can reject, demonstrating a mature integration of human judgment.",
-        "Deployment has progressed beyond initial pilots, with companies like Waymo operating remote assistance at commercial scale and others establishing dedicated control facilities. These centers are evolving into comprehensive fleet management hubs, handling not only operational oversight but also routing optimization, maintenance coordination, and customer support. As of 2026, teleoperation control centers are a vital infrastructure layer for the widespread adoption of autonomous vehicles."
+        "Decentralized product passports leverage blockchain or distributed ledger technology to create secure, digital identities for garments. These immutable records detail a product's entire lifecycle, from sourcing raw materials through manufacturing, distribution, and ownership changes. Cryptographically secured and distributed, these digital passports are resistant to tampering and accessible to authorized parties.",
+        "This technology is crucial for verifying supply chain transparency and product authenticity, addressing issues like counterfeiting and opaque practices prevalent in the fashion industry. By offering verifiable data, decentralized passports empower consumers to confirm sustainability and ethical production claims. They also support circular economy models by tracking items through resale and recycling processes. The upcoming EU Digital Product Passport regulation for textiles, effective in 2026, is a significant catalyst for industry-wide adoption.",
+        "While essential for brands demonstrating ethical and sustainable commitments and for informed consumer choices, implementation faces hurdles. These include the complexity of data input, the necessity for full supply chain participation, and concerns regarding data privacy and access. As these challenges are overcome and regulatory mandates take effect, decentralized product passports are poised to fundamentally alter how fashion products are tracked, validated, and valued throughout their existence."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "2015-01-09",
-          "event": "Nissan and NASA announced a five-year partnership to test proof-of-concept remote operation of autonomous vehicles at NASA Ames. The release says testing was planned for late 2015.",
+          "reached_on": "2015",
+          "event": "Project Provenance published a whitepaper proposing blockchain-based digital 'passports' for physical products to prove authenticity and origin, with examples including fabric and jeans.",
           "confidence": "medium",
           "source": {
-            "url": "https://usa.nissannews.com/en-US/releases/nissan-and-nasa-partner-to-jointly-develop-and-deploy-autonomous-drive-vehicles-by-end-of-year",
-            "title": "Nissan and NASA partner to jointly develop and deploy autonomous drive vehicles by end of year"
+            "url": "https://www.provenance.org/whitepaper",
+            "title": "Provenance whitepaper (Thought Leadership)"
           }
         },
         {
           "level": 5,
-          "reached_on": "2017-12-05",
-          "event": "Phantom Auto tests its remote-driving system on a Mountain View residential street: an engineer a few blocks away steers a Lincoln MKZ around a dumpster using a wheel, pedals and camera displays.",
+          "reached_on": "2016-10-18",
+          "event": "Babyghost and VeChain showed 20 garment looks with embedded NFC chips holding keys checked against the blockchain, plus 80 tagged handbags, at Shanghai Fashion Week.",
           "confidence": "medium",
           "source": {
-            "url": "https://preview-prod.w.sfchronicle.com/news/article/Phantom-Auto-plans-remote-control-centers-for-12408046.php",
-            "title": "Phantom Auto plans remote control centers for driverless cars"
+            "url": "https://bitcoinmagazine.com/culture/babyghost-and-vechain-fashion-on-the-blockchain-1476807653",
+            "title": "Babyghost and VeChain: Fashion on the Blockchain"
           }
         },
         {
           "level": 6,
-          "reached_on": "2017-01-06",
-          "event": "Nissan shows Seamless Autonomous Mobility at CES with a live link to its Silicon Valley research center, where a human mobility manager helps a car through unexpected situations.",
-          "confidence": "medium",
+          "reached_on": "2017-05-11",
+          "event": "Provenance and designer Martine Jarlgaard showed a garment with a blockchain token and QR/NFC label tracing it from farm to finished item at the Copenhagen Fashion Summit.",
+          "confidence": "high",
           "source": {
-            "url": "https://global.nissannews.com/en/releases/seamless-autonomous-mobility-sam-the-ultimate-nissan-intelligent-integration",
-            "title": "Seamless Autonomous Mobility (SAM): The Ultimate Nissan Intelligent Integration"
+            "url": "https://cointelegraph.com/news/blockchain-startup-teams-up-with-london-designer-to-transform-fashion-industry",
+            "title": "Blockchain startup teams up with London designer to transform fashion industry"
           }
         },
         {
-          "level": 8,
-          "reached_on": "2026-02-17",
-          "event": "Waymo reports that remote assistance (advice the driving system can accept or reject) runs inside its paid commercial robotaxi service: about 3,000 vehicles, over 400,000 rides a week, about 70 agents on duty.",
+          "level": 7,
+          "reached_on": "2019-09-05",
+          "event": "Lenzing, TextileGenesis, WWF and Hong Kong brand Chicks ran a pilot following 49 garment SKUs (about 25,000 pieces) from fibre to retail, using blockchain fibrecoins. Shoppers could scan a barcode at the point of sale.",
           "confidence": "medium",
           "source": {
-            "url": "https://waymo.com/blog/shorts/advice-not-control-the-role-of-remote-assistance/",
-            "title": "Advice, not control: the role of remote assistance"
+            "url": "https://innovationintextiles.com/lenzing-presents-first-blockchain-pilot-project",
+            "title": "Lenzing presents first blockchain pilot project"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2019,
-          "statement": "Drone Operation Centers",
-          "verdict": "persisted",
+          "year": 2023,
+          "statement": "Information being passed along the supply chain about processes is now documented by a new digital exchange— the digital passport.",
+          "verdict": "renamed",
           "about": {
-            "title": "Drone Operation Centers",
-            "relation": "broader"
+            "title": "Digital Passports and Smart Contracts",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-116"
-        },
-        {
-          "year": 2020,
-          "statement": "Drone Operation Centers",
-          "verdict": "faded",
-          "about": {
-            "title": "Drone Operation Centers",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-183"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-567"
         }
       ]
     }
