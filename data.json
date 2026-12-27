@@ -914,6 +914,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 180,
+      "current_answer": "Overland corridors proved vital crisis resilience—moving 1M+ TEUs between March and October 2026 as direct maritime volume plunged 90.1% in Q2 and nearly 60% in H1—and fast-tracking Fujairah to 18–24 months creates a structural east-coast hedge, though Oman's Sohar (+40.6%) risks retaining diverted transshipment.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261217-hormuz-not-normal",
+        "sig-20261112-land-corridors-1m-teu",
+        "sig-20260920-fujairah-fast-track",
+        "sig-20261201-sohar-surges-40pct"
+      ],
+      "flip_conditions": [
+        "Strait of Hormuz maritime security normalizes in 2027, restoring direct Jebel Ali container calls toward its 15.55M TEU 2025 baseline.",
+        "Oman's Sohar and Duqm ports convert temporary bypass calls into permanent mainline transshipment contracts before DP World's Fujairah terminals open."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -928,6 +941,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 180,
+      "current_answer": "Competition has intensified sharply: Khalifa Port jumped to 34th globally (+21.6%, with CMA Terminals hitting 1.3M TEUs) and AD Ports posted record AED 1B Q3 profit, forcing Jebel Ali to defend share via its JAFZA ecosystem, dual-coast 22M TEU Fujairah capacity, and Maritime ACI customs speed.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261027-khalifa-port-34th",
+        "sig-20261111-adports-record-q3",
+        "sig-20260720-dpw-fujairah-concession",
+        "sig-20261206-dubai-maritime-aci"
+      ],
+      "flip_conditions": [
+        "Jebel Ali recaptures lost mainline alliance loops post-Hormuz while Fujairah's east-coast berths give DP World an exclusive dual-coast advantage Khalifa lacks.",
+        "MSC, COSCO, and CMA CGM consolidate additional Gulf transshipment loops into Khalifa Port's equity terminals as it scales toward 10.5M TEU."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -942,6 +968,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 180,
+      "current_answer": "Landside automation and rail decarbonization are advancing steadily—with BOXBAY validated for commercial rollout at London Gateway, SHIFFT autonomous transport launching at Jebel Ali, and Etihad Rail solar/BESS and CO2 certificates live—while deferred IMO carbon pricing keeps near-term focus off green marine fuels.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20261108-dpw-shifft-autonomous",
+        "sig-20260215-boxbay-london-gateway",
+        "sig-20260622-dpw-ecoroute-launch",
+        "sig-20260615-imo-net-zero-delay"
+      ],
+      "flip_conditions": [
+        "DP World commits capex to commercial BOXBAY high-bay retrofits across Jebel Ali Terminals 1–4 following London Gateway deployment.",
+        "Hafeet Rail completes the 238 km Oman–UAE link, shifting a major share of the 3,000 daily bypass truck trips onto electrified or lower-emission rail."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -956,92 +995,165 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 180,
+      "current_answer": "The 2026 Hormuz shock accelerated Jebel Ali's pivot into an integrated multimodal platform: Maritime ACI pre-arrival clearance, sealed Dubai–Oman customs corridors, 1M+ TEUs of overland orchestration, and Hafeet Rail (40% complete) keep JAFZA distribution value anchored in Dubai even when IMEC remains paused.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261206-dubai-maritime-aci",
+        "sig-20261112-land-corridors-1m-teu",
+        "sig-20260420-hafeet-rail-40pct",
+        "sig-20260815-imec-corridor-revival"
+      ],
+      "flip_conditions": [
+        "IMEC geopolitical friction eases and transcontinental rail-sea volumes resume, expanding Jebel Ali's reach into European supply chains.",
+        "Border-clearance friction or overland trucking costs erode JAFZA's landed-cost advantage once direct Gulf vessel calls resume."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     }
   ],
   "measures": [
     {
-      "metric": "jebel_ali_teu",
-      "label": "Jebel Ali containers",
-      "group": "Jebel Ali containers in million TEU, per year",
-      "value": 13.7,
+      "metric": "dpw_global_9m_teu",
+      "label": "DP World global 9M containers",
+      "group": "DP World global portfolio in million TEU, per year",
+      "value": 64.3,
       "status": "actual",
       "unit": "million TEU",
-      "node_id": "off-containers",
-      "as_of": "2021-12-31",
-      "source": "https://www.portseurope.com/dp-world-container-throughput-reaches-93-4-million-teu-in-2025/",
+      "node_id": "dp-world-gcc",
+      "as_of": "2026-09-30",
+      "source": "https://www.hellenicshippingnews.com/dp-world-9m-2026-throughput-reached-64-3-million-teu/",
       "visibility": "public"
     },
     {
-      "metric": "jebel_ali_teu",
-      "label": "Jebel Ali containers",
-      "group": "Jebel Ali containers in million TEU, per year",
-      "value": 14,
+      "metric": "dpw_global_teu",
+      "label": "DP World global containers",
+      "group": "DP World global portfolio in million TEU, per year",
+      "value": 43.4,
       "status": "actual",
       "unit": "million TEU",
-      "node_id": "off-containers",
-      "as_of": "2022-12-31",
-      "source": "https://www.portseurope.com/dp-world-container-throughput-reaches-93-4-million-teu-in-2025/",
+      "node_id": "dp-world-gcc",
+      "as_of": "2009-12-31",
+      "source": "https://www.dpworld.com/rwanda/-/media/project/dpwg/dpwg-tenant/corporate/global/media-files/investor-relations/regulatory-announcements/regulatory-announcements/dp-world-2020_preliminary-results-presentation_18-mar-2021_final.pdf?rev=c0897d0210014b0680c534f8c0951882",
       "visibility": "public"
     },
     {
-      "metric": "jebel_ali_teu",
-      "label": "Jebel Ali containers",
-      "group": "Jebel Ali containers in million TEU, per year",
-      "value": 14.47,
+      "metric": "dpw_global_teu",
+      "label": "DP World global containers",
+      "group": "DP World global portfolio in million TEU, per year",
+      "value": 49.6,
       "status": "actual",
       "unit": "million TEU",
-      "node_id": "off-containers",
-      "as_of": "2023-12-31",
-      "source": "https://www.portseurope.com/dp-world-container-throughput-reaches-93-4-million-teu-in-2025/",
+      "node_id": "dp-world-gcc",
+      "as_of": "2010-12-31",
+      "source": "https://www.dpworld.com/rwanda/-/media/project/dpwg/dpwg-tenant/corporate/global/media-files/investor-relations/regulatory-announcements/regulatory-announcements/dp-world-2020_preliminary-results-presentation_18-mar-2021_final.pdf?rev=c0897d0210014b0680c534f8c0951882",
       "visibility": "public"
     },
     {
-      "metric": "jebel_ali_teu",
-      "label": "Jebel Ali containers",
-      "group": "Jebel Ali containers in million TEU, per year",
-      "value": 15.5,
+      "metric": "dpw_global_teu",
+      "label": "DP World global containers",
+      "group": "DP World global portfolio in million TEU, per year",
+      "value": 54.7,
       "status": "actual",
       "unit": "million TEU",
-      "node_id": "off-containers",
-      "as_of": "2024-12-31",
-      "source": "https://www.portseurope.com/dp-world-container-throughput-reaches-93-4-million-teu-in-2025/",
+      "node_id": "dp-world-gcc",
+      "as_of": "2011-12-31",
+      "source": "https://www.dpworld.com/rwanda/-/media/project/dpwg/dpwg-tenant/corporate/global/media-files/investor-relations/regulatory-announcements/regulatory-announcements/dp-world-2020_preliminary-results-presentation_18-mar-2021_final.pdf?rev=c0897d0210014b0680c534f8c0951882",
       "visibility": "public"
     },
     {
-      "metric": "jebel_ali_teu",
-      "label": "Jebel Ali containers",
-      "group": "Jebel Ali containers in million TEU, per year",
-      "value": 15.55,
+      "metric": "dpw_global_teu",
+      "label": "DP World global containers",
+      "group": "DP World global portfolio in million TEU, per year",
+      "value": 56.1,
       "status": "actual",
       "unit": "million TEU",
-      "node_id": "off-containers",
-      "as_of": "2025-12-31",
-      "source": "https://www.portseurope.com/dp-world-container-throughput-reaches-93-4-million-teu-in-2025/",
+      "node_id": "dp-world-gcc",
+      "as_of": "2012-12-31",
+      "source": "https://www.dpworld.com/rwanda/-/media/project/dpwg/dpwg-tenant/corporate/global/media-files/investor-relations/regulatory-announcements/regulatory-announcements/dp-world-2020_preliminary-results-presentation_18-mar-2021_final.pdf?rev=c0897d0210014b0680c534f8c0951882",
       "visibility": "public"
     },
     {
-      "metric": "jebel_ali_h1_teu",
-      "label": "Jebel Ali H1 containers",
-      "group": "Jebel Ali H1 containers (Hormuz impact)",
-      "value": 7.77,
+      "metric": "dpw_global_teu",
+      "label": "DP World global containers",
+      "group": "DP World global portfolio in million TEU, per year",
+      "value": 55,
       "status": "actual",
       "unit": "million TEU",
-      "node_id": "off-containers",
-      "as_of": "2025-06-30",
-      "source": "https://www.marineinsight.com/dubais-jebel-ali-port-falls-out-of-global-top-30-as-strait-of-hormuz-disruption-cuts-gulf-traffic/",
+      "node_id": "dp-world-gcc",
+      "as_of": "2013-12-31",
+      "source": "https://www.dpworld.com/rwanda/-/media/project/dpwg/dpwg-tenant/corporate/global/media-files/investor-relations/regulatory-announcements/regulatory-announcements/dp-world-2020_preliminary-results-presentation_18-mar-2021_final.pdf?rev=c0897d0210014b0680c534f8c0951882",
       "visibility": "public"
     },
     {
-      "metric": "jebel_ali_h1_teu",
-      "label": "Jebel Ali H1 containers",
-      "group": "Jebel Ali H1 containers (Hormuz impact)",
-      "value": 3.14,
+      "metric": "dpw_global_teu",
+      "label": "DP World global containers",
+      "group": "DP World global portfolio in million TEU, per year",
+      "value": 59.9,
       "status": "actual",
       "unit": "million TEU",
-      "node_id": "off-containers",
-      "as_of": "2026-06-30",
-      "source": "https://www.marineinsight.com/dubais-jebel-ali-port-falls-out-of-global-top-30-as-strait-of-hormuz-disruption-cuts-gulf-traffic/",
+      "node_id": "dp-world-gcc",
+      "as_of": "2014-12-31",
+      "source": "https://www.dpworld.com/rwanda/-/media/project/dpwg/dpwg-tenant/corporate/global/media-files/investor-relations/regulatory-announcements/regulatory-announcements/dp-world-2020_preliminary-results-presentation_18-mar-2021_final.pdf?rev=c0897d0210014b0680c534f8c0951882",
+      "visibility": "public"
+    },
+    {
+      "metric": "dpw_global_teu",
+      "label": "DP World global containers",
+      "group": "DP World global portfolio in million TEU, per year",
+      "value": 61.7,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "dp-world-gcc",
+      "as_of": "2015-12-31",
+      "source": "https://www.dpworld.com/rwanda/-/media/project/dpwg/dpwg-tenant/corporate/global/media-files/investor-relations/regulatory-announcements/regulatory-announcements/dp-world-2020_preliminary-results-presentation_18-mar-2021_final.pdf?rev=c0897d0210014b0680c534f8c0951882",
+      "visibility": "public"
+    },
+    {
+      "metric": "dpw_global_teu",
+      "label": "DP World global containers",
+      "group": "DP World global portfolio in million TEU, per year",
+      "value": 63.7,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "dp-world-gcc",
+      "as_of": "2016-12-31",
+      "source": "https://www.dpworld.com/rwanda/-/media/project/dpwg/dpwg-tenant/corporate/global/media-files/investor-relations/regulatory-announcements/regulatory-announcements/dp-world-2020_preliminary-results-presentation_18-mar-2021_final.pdf?rev=c0897d0210014b0680c534f8c0951882",
+      "visibility": "public"
+    },
+    {
+      "metric": "dpw_global_teu",
+      "label": "DP World global containers",
+      "group": "DP World global portfolio in million TEU, per year",
+      "value": 70.1,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "dp-world-gcc",
+      "as_of": "2017-12-31",
+      "source": "https://www.dpworld.com/rwanda/-/media/project/dpwg/dpwg-tenant/corporate/global/media-files/investor-relations/regulatory-announcements/regulatory-announcements/dp-world-2020_preliminary-results-presentation_18-mar-2021_final.pdf?rev=c0897d0210014b0680c534f8c0951882",
+      "visibility": "public"
+    },
+    {
+      "metric": "dpw_global_teu",
+      "label": "DP World global containers",
+      "group": "DP World global portfolio in million TEU, per year",
+      "value": 71.4,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "dp-world-gcc",
+      "as_of": "2018-12-31",
+      "source": "https://www.dpworld.com/rwanda/-/media/project/dpwg/dpwg-tenant/corporate/global/media-files/investor-relations/regulatory-announcements/regulatory-announcements/dp-world-2020_preliminary-results-presentation_18-mar-2021_final.pdf?rev=c0897d0210014b0680c534f8c0951882",
+      "visibility": "public"
+    },
+    {
+      "metric": "dpw_global_teu",
+      "label": "DP World global containers",
+      "group": "DP World global portfolio in million TEU, per year",
+      "value": 71.2,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "dp-world-gcc",
+      "as_of": "2019-12-31",
+      "source": "https://www.dpworld.com/rwanda/-/media/project/dpwg/dpwg-tenant/corporate/global/media-files/investor-relations/regulatory-announcements/regulatory-announcements/dp-world-2020_preliminary-results-presentation_18-mar-2021_final.pdf?rev=c0897d0210014b0680c534f8c0951882",
       "visibility": "public"
     },
     {
@@ -1117,15 +1229,267 @@
       "visibility": "public"
     },
     {
-      "metric": "dpw_global_9m_teu",
-      "label": "DP World global 9M containers",
-      "group": "DP World global portfolio in million TEU, per year",
-      "value": 64.3,
+      "metric": "jebel_ali_h1_teu",
+      "label": "Jebel Ali H1 containers",
+      "group": "Jebel Ali H1 containers (Hormuz impact)",
+      "value": 7.77,
       "status": "actual",
       "unit": "million TEU",
-      "node_id": "dp-world-gcc",
-      "as_of": "2026-09-30",
-      "source": "https://www.hellenicshippingnews.com/dp-world-9m-2026-throughput-reached-64-3-million-teu/",
+      "node_id": "off-containers",
+      "as_of": "2025-06-30",
+      "source": "https://www.marineinsight.com/dubais-jebel-ali-port-falls-out-of-global-top-30-as-strait-of-hormuz-disruption-cuts-gulf-traffic/",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_h1_teu",
+      "label": "Jebel Ali H1 containers",
+      "group": "Jebel Ali H1 containers (Hormuz impact)",
+      "value": 3.14,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2026-06-30",
+      "source": "https://www.marineinsight.com/dubais-jebel-ali-port-falls-out-of-global-top-30-as-strait-of-hormuz-disruption-cuts-gulf-traffic/",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 11.6,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2010-12-31",
+      "source": "https://gcaptain.com/world-handled-million-2010-gain/",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 13,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2011-12-31",
+      "source": "https://www.ft.lk/shippingaviation/dp-world-posts-record-container-volumes-in-2011/21-70248",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 13.3,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2012-12-31",
+      "source": "https://www.maritimeprofessional.com/news/dubai-ports-container-throughput-milestone-231279",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 13.6,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2013-12-31",
+      "source": "https://www.logisticsmiddleeast.com/logistics/article-9541-dp-world-container-volumes-up-in-2013",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 15.2,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2014-12-31",
+      "source": "https://www.themaritimestandard.com/jebel-ali-drives-volume-growth-dp-world/",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 15.6,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2015-12-31",
+      "source": "https://www.dpworld.com/en/news/dp-world-records-highest-cargo-volumes-at-jebel-ali-port-since-2015",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 14.8,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2016-12-31",
+      "source": "https://www.dpworld.com/somaliland/-/media/project/dpwg/dpwg-tenant/corporate/global/media-files/investor-relations/financials-and-presentation/financial-reports/annual-results/2016/dp-world-annual-report-2016.pdf?rev=aca5f4c57d584abf880cf0c2a09e47c5",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 15.4,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2017-12-31",
+      "source": "https://www.themaritimestandard.com/record-throughput-dp-world/",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 15,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2018-12-31",
+      "source": "https://www.dpworld.com/en/news/dp-world-handles-71-million-teu-and-reports-29-volume-growth-in-2018",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 14.11,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2019-12-31",
+      "source": "https://www.dpworld.com/rwanda/-/media/project/dpwg/dpwg-tenant/corporate/global/media-files/investor-relations/financials-and-presentation/financial-reports/financial-results/2019/dpworld2019-preliminary-results-presentation11mar20final2.pdf?rev=96aa60a63e6e4fe4ab9400f03f20046f",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 13.49,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2020-12-31",
+      "source": "https://www.dpworld.com/rwanda/-/media/project/dpwg/dpwg-tenant/corporate/global/media-files/investor-relations/regulatory-announcements/regulatory-announcements/dp-world-2020_preliminary-results-presentation_18-mar-2021_final.pdf?rev=c0897d0210014b0680c534f8c0951882",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 13.7,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2021-12-31",
+      "source": "https://www.portseurope.com/dp-world-container-throughput-reaches-93-4-million-teu-in-2025/",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 14,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2022-12-31",
+      "source": "https://www.portseurope.com/dp-world-container-throughput-reaches-93-4-million-teu-in-2025/",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 14.47,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2023-12-31",
+      "source": "https://www.portseurope.com/dp-world-container-throughput-reaches-93-4-million-teu-in-2025/",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 15.5,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2024-12-31",
+      "source": "https://www.portseurope.com/dp-world-container-throughput-reaches-93-4-million-teu-in-2025/",
+      "visibility": "public"
+    },
+    {
+      "metric": "jebel_ali_teu",
+      "label": "Jebel Ali containers",
+      "group": "Jebel Ali containers in million TEU, per year",
+      "value": 15.55,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "off-containers",
+      "as_of": "2025-12-31",
+      "source": "https://www.portseurope.com/dp-world-container-throughput-reaches-93-4-million-teu-in-2025/",
+      "visibility": "public"
+    },
+    {
+      "metric": "dpw_uae_target_cap",
+      "label": "DP World UAE gateway target capacity",
+      "group": "Regional Gulf port benchmarks",
+      "value": 22,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "loc-fujairah-gateway",
+      "as_of": "2028-06-30",
+      "source": "https://www.dpworld.com/en/news/dp-world-to-expand-uae-gateway-network-with-new-fujairah-terminals",
+      "visibility": "public"
+    },
+    {
+      "metric": "khalifa_port_target_cap",
+      "label": "Khalifa Port target capacity",
+      "group": "Regional Gulf port benchmarks",
+      "value": 10.5,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "ply-khalifa-port",
+      "as_of": "2028-01-01",
+      "source": "https://www.adportsgroup.com/news-and-media/2025/11/18/ad-ports-group-signs-agreement-with-cma-cgm-group-to-expand-terminal-at-khalifa-port/",
+      "visibility": "public"
+    },
+    {
+      "metric": "khalifa_port_teu",
+      "label": "Khalifa Port throughput",
+      "group": "Regional Gulf port benchmarks",
+      "value": 6.6,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "ply-khalifa-port",
+      "as_of": "2025-12-31",
+      "source": "https://en.portnews.ru/news/398824/",
+      "visibility": "public"
+    },
+    {
+      "metric": "sohar_port_10m_teu",
+      "label": "Sohar Port 10M throughput",
+      "group": "Regional Gulf port benchmarks",
+      "value": 0.97,
+      "status": "actual",
+      "unit": "million TEU",
+      "node_id": "ply-east-coast-ports",
+      "as_of": "2026-10-31",
+      "source": "https://www.shipuniverse.com/news/omans-sohar-port-surges-40-6-as-container-trade-shifts-outside-the-strait-of-hormuz/",
       "visibility": "public"
     },
     {
@@ -1153,51 +1517,171 @@
       "visibility": "public"
     },
     {
-      "metric": "khalifa_port_teu",
-      "label": "Khalifa Port throughput",
-      "group": "Regional Gulf port benchmarks",
-      "value": 6.6,
+      "metric": "ship_calls",
+      "label": "Vessel calls (IMF PortWatch)",
+      "group": "Sea-going ships per year",
+      "value": 5801,
       "status": "actual",
-      "unit": "million TEU",
-      "node_id": "ply-khalifa-port",
+      "unit": "ships",
+      "node_id": "dp-world-gcc",
+      "as_of": "2019-12-31",
+      "source": "https://portwatch.imf.org/pages/port-monitor?portid=port744",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_calls",
+      "label": "Vessel calls (IMF PortWatch)",
+      "group": "Sea-going ships per year",
+      "value": 7167,
+      "status": "actual",
+      "unit": "ships",
+      "node_id": "dp-world-gcc",
+      "as_of": "2020-12-31",
+      "source": "https://portwatch.imf.org/pages/port-monitor?portid=port744",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_calls",
+      "label": "Vessel calls (IMF PortWatch)",
+      "group": "Sea-going ships per year",
+      "value": 7028,
+      "status": "actual",
+      "unit": "ships",
+      "node_id": "dp-world-gcc",
+      "as_of": "2021-12-31",
+      "source": "https://portwatch.imf.org/pages/port-monitor?portid=port744",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_calls",
+      "label": "Vessel calls (IMF PortWatch)",
+      "group": "Sea-going ships per year",
+      "value": 7889,
+      "status": "actual",
+      "unit": "ships",
+      "node_id": "dp-world-gcc",
+      "as_of": "2022-12-31",
+      "source": "https://portwatch.imf.org/pages/port-monitor?portid=port744",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_calls",
+      "label": "Vessel calls (IMF PortWatch)",
+      "group": "Sea-going ships per year",
+      "value": 8656,
+      "status": "actual",
+      "unit": "ships",
+      "node_id": "dp-world-gcc",
+      "as_of": "2023-12-31",
+      "source": "https://portwatch.imf.org/pages/port-monitor?portid=port744",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_calls",
+      "label": "Vessel calls (IMF PortWatch)",
+      "group": "Sea-going ships per year",
+      "value": 8696,
+      "status": "actual",
+      "unit": "ships",
+      "node_id": "dp-world-gcc",
+      "as_of": "2024-12-31",
+      "source": "https://portwatch.imf.org/pages/port-monitor?portid=port744",
+      "visibility": "public"
+    },
+    {
+      "metric": "ship_calls",
+      "label": "Vessel calls (IMF PortWatch)",
+      "group": "Sea-going ships per year",
+      "value": 9209,
+      "status": "actual",
+      "unit": "ships",
+      "node_id": "dp-world-gcc",
       "as_of": "2025-12-31",
-      "source": "https://en.portnews.ru/news/398824/",
+      "source": "https://portwatch.imf.org/pages/port-monitor?portid=port744",
       "visibility": "public"
     },
     {
-      "metric": "khalifa_port_target_cap",
-      "label": "Khalifa Port target capacity",
-      "group": "Regional Gulf port benchmarks",
-      "value": 10.5,
+      "metric": "seaborne_cargo",
+      "label": "Estimated seaborne cargo (IMF PortWatch)",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 202.05,
       "status": "actual",
-      "unit": "million TEU",
-      "node_id": "ply-khalifa-port",
-      "as_of": "2028-01-01",
-      "source": "https://www.adportsgroup.com/news-and-media/2025/11/18/ad-ports-group-signs-agreement-with-cma-cgm-group-to-expand-terminal-at-khalifa-port/",
+      "unit": "million tonnes",
+      "node_id": "dp-world-gcc",
+      "as_of": "2019-12-31",
+      "source": "https://portwatch.imf.org/pages/port-monitor?portid=port744",
       "visibility": "public"
     },
     {
-      "metric": "sohar_port_10m_teu",
-      "label": "Sohar Port 10M throughput",
-      "group": "Regional Gulf port benchmarks",
-      "value": 0.97,
+      "metric": "seaborne_cargo",
+      "label": "Estimated seaborne cargo (IMF PortWatch)",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 191.91,
       "status": "actual",
-      "unit": "million TEU",
-      "node_id": "ply-east-coast-ports",
-      "as_of": "2026-10-31",
-      "source": "https://www.shipuniverse.com/news/omans-sohar-port-surges-40-6-as-container-trade-shifts-outside-the-strait-of-hormuz/",
+      "unit": "million tonnes",
+      "node_id": "dp-world-gcc",
+      "as_of": "2020-12-31",
+      "source": "https://portwatch.imf.org/pages/port-monitor?portid=port744",
       "visibility": "public"
     },
     {
-      "metric": "dpw_uae_target_cap",
-      "label": "DP World UAE gateway target capacity",
-      "group": "Regional Gulf port benchmarks",
-      "value": 22,
+      "metric": "seaborne_cargo",
+      "label": "Estimated seaborne cargo (IMF PortWatch)",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 199.31,
       "status": "actual",
-      "unit": "million TEU",
-      "node_id": "loc-fujairah-gateway",
-      "as_of": "2028-06-30",
-      "source": "https://www.dpworld.com/en/news/dp-world-to-expand-uae-gateway-network-with-new-fujairah-terminals",
+      "unit": "million tonnes",
+      "node_id": "dp-world-gcc",
+      "as_of": "2021-12-31",
+      "source": "https://portwatch.imf.org/pages/port-monitor?portid=port744",
+      "visibility": "public"
+    },
+    {
+      "metric": "seaborne_cargo",
+      "label": "Estimated seaborne cargo (IMF PortWatch)",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 211.65,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "dp-world-gcc",
+      "as_of": "2022-12-31",
+      "source": "https://portwatch.imf.org/pages/port-monitor?portid=port744",
+      "visibility": "public"
+    },
+    {
+      "metric": "seaborne_cargo",
+      "label": "Estimated seaborne cargo (IMF PortWatch)",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 219.91,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "dp-world-gcc",
+      "as_of": "2023-12-31",
+      "source": "https://portwatch.imf.org/pages/port-monitor?portid=port744",
+      "visibility": "public"
+    },
+    {
+      "metric": "seaborne_cargo",
+      "label": "Estimated seaborne cargo (IMF PortWatch)",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 232.76,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "dp-world-gcc",
+      "as_of": "2024-12-31",
+      "source": "https://portwatch.imf.org/pages/port-monitor?portid=port744",
+      "visibility": "public"
+    },
+    {
+      "metric": "seaborne_cargo",
+      "label": "Estimated seaborne cargo (IMF PortWatch)",
+      "group": "Total seaborne cargo in million tonnes, per year",
+      "value": 233.27,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "dp-world-gcc",
+      "as_of": "2025-12-31",
+      "source": "https://portwatch.imf.org/pages/port-monitor?portid=port744",
       "visibility": "public"
     }
   ],
@@ -3089,7 +3573,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-25T23:31:01.905Z",
+  "built_at": "2026-12-26T19:20:25.333Z",
   "implications": [
     {
       "id": "imp-500k-overland-scale",
@@ -3115,6 +3599,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Sustained 6% like-for-like growth outside Jebel Ali keeps DP World's global carrier relationships intact during Gulf rerouting.",
+      "belief_delta": "Previously feared a severe Jebel Ali downturn would strain DP World's carrier leverage and capex capacity; 64.3M global TEUs and 6% non-Jebel Ali growth confirm international diversification cushions Gulf shocks.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3129,6 +3614,7 @@
       ],
       "direction": "threat",
       "impact_summary": "AD Ports Group's record AED 1B Q3 profit strengthens its war chest to expand competing Gulf and international feeder networks.",
+      "belief_delta": "Previously treated Abu Dhabi's port buildout as a longer-term competitive horizon; AD Ports' record AED 1B Q3 profit (+64% YoY) accelerates its capital firepower for rival Gulf and feeder networks.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3183,6 +3669,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Duqm's 34,024 Ro-Ro units show automotive and project cargo lines actively testing Arabian Sea alternatives outside Hormuz.",
+      "belief_delta": "Previously focused Hormuz bypass competition solely on container traffic; Duqm handling 34,024 Ro-Ro units shows automotive and project-cargo liners are also shifting outside the Strait.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "accepted"
@@ -3251,6 +3738,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Accelerating Fujairah terminals to 18–24 months structurally reduces Jebel Ali's single-chokepoint exposure by anchoring an east-coast Gulf of Oman entry.",
+      "belief_delta": "Previously expected east-coast terminal capacity to take five-plus years to materialize; compressing Fujairah's phased opening to 18–24 months brings dual-coast resilience inside the current planning cycle.",
       "changes": [
         {
           "node_id": "loc-fujairah-gateway",
@@ -3299,6 +3787,7 @@
       ],
       "direction": "threat",
       "impact_summary": "A nearly 60% H1 drop in direct maritime TEUs exposes Jebel Ali's geographic vulnerability inside the Strait of Hormuz, unlike open-sea hubs.",
+      "belief_delta": "Previously treated Jebel Ali's inside-the-Gulf geography as a manageable geopolitical tail risk; a nearly 60% H1 maritime TEU drop exposed acute single-chokepoint vulnerability.",
       "changes": [
         {
           "node_id": "off-containers",
@@ -3319,6 +3808,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Persistent Hormuz risk in late 2026 confirms that fast-tracking Fujairah east-coast terminals is a structural necessity, not a temporary hedge.",
+      "belief_delta": "Previously hoped Gulf shipping risk would subside after September oil recovery; Brookings' December warning confirms Fujairah east-coast terminals are a permanent structural necessity rather than a temporary hedge.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3401,6 +3891,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Khalifa Port's 21.6% surge and climb to 34th globally intensify inter-emirate rivalry for mainline alliances once Gulf traffic recovers.",
+      "belief_delta": "Previously viewed Jebel Ali's 15.55M TEU scale as insulating it from inter-emirate rivalry; Khalifa Port's 21.6% jump to 34th globally proves carrier-backed equity terminals are actively closing the gap.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3435,6 +3926,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Moving 1M+ TEUs overland proves Jebel Ali and JAFZA can retain customs clearance and distribution value even when direct Strait of Hormuz vessel calls drop.",
+      "belief_delta": "Previously assumed a Strait of Hormuz closure would sever JAFZA from global trade flows; moving 1M+ TEUs overland proves Dubai can retain customs and distribution value as a land-bridge hub.",
       "changes": [
         {
           "node_id": "off-multimodal",
@@ -3455,6 +3947,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Electronic pre-arrival cargo clearance under Maritime ACI trims dwell times and strengthens Jebel Ali's digital trade edge.",
+      "belief_delta": "Previously relied on post-arrival manifest processing at Jebel Ali; Dubai Customs' Maritime ACI system shifts clearance upstream before vessels berth, tightening Jebel Ali's digital dwell-time advantage.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3517,6 +4010,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Partnering with SHIFFT adds autonomous quay-to-gate transfers alongside BOXBAY, raising terminal productivity ahead of 2027 rollout.",
+      "belief_delta": "Previously focused Jebel Ali's terminal automation roadmap primarily on BOXBAY high-bay stacking; partnering with SHIFFT extends autonomy to quay-to-gate horizontal container transport.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3531,6 +4025,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Sohar's 40.6% container surge highlights both its role as a friendly bypass partner and its emerging risk of retaining diverted transshipment permanently.",
+      "belief_delta": "Previously viewed Oman's Sohar Port mainly as a complementary overflow partner; a 40.6% surge to 967,300 TEUs reveals a real risk that east-coast rivals retain diverted Gulf transshipment permanently.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3545,6 +4040,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "A Q1 2027 Suez Canal return restores faster Europe–Middle East mainline transit times, supporting Jebel Ali's post-disruption volume recovery.",
+      "belief_delta": "Previously assumed Red Sea rerouting would persist well into 2027; Hapag-Lloyd's Q1 2027 Suez target opens a faster Europe–Middle East mainline recovery path once Gulf security stabilizes.",
       "time_horizon": "0-12m",
       "confidence": "medium",
       "status": "accepted"
@@ -3557,7 +4053,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:uae-jebel-ali",
-    "checked_at": "2026-12-25T23:31:01.832Z",
+    "checked_at": "2026-12-26T19:20:25.266Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -3574,14 +4070,8 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "jebel_ali_teu",
-        "message": "Measure 'Jebel Ali containers' (jebel_ali_teu) is stale (> 14 days since 2025-12-31)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "jebel_ali_h1_teu",
-        "message": "Measure 'Jebel Ali H1 containers' (jebel_ali_h1_teu) is stale (> 14 days since 2026-06-30)."
+        "entity_id": "dpw_global_9m_teu",
+        "message": "Measure 'DP World global 9M containers' (dpw_global_9m_teu) is stale (> 14 days since 2026-09-30)."
       },
       {
         "kind": "stale_measure",
@@ -3592,14 +4082,14 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "dpw_global_9m_teu",
-        "message": "Measure 'DP World global 9M containers' (dpw_global_9m_teu) is stale (> 14 days since 2026-09-30)."
+        "entity_id": "jebel_ali_h1_teu",
+        "message": "Measure 'Jebel Ali H1 containers' (jebel_ali_h1_teu) is stale (> 14 days since 2026-06-30)."
       },
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "uae_overland_bypass_teu",
-        "message": "Measure 'Overland bypass volume' (uae_overland_bypass_teu) is stale (> 14 days since 2026-10-31)."
+        "entity_id": "jebel_ali_teu",
+        "message": "Measure 'Jebel Ali containers' (jebel_ali_teu) is stale (> 14 days since 2025-12-31)."
       },
       {
         "kind": "stale_measure",
@@ -3612,6 +4102,24 @@
         "severity": "medium",
         "entity_id": "sohar_port_10m_teu",
         "message": "Measure 'Sohar Port 10M throughput' (sohar_port_10m_teu) is stale (> 14 days since 2026-10-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "uae_overland_bypass_teu",
+        "message": "Measure 'Overland bypass volume' (uae_overland_bypass_teu) is stale (> 14 days since 2026-10-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "ship_calls",
+        "message": "Measure 'Vessel calls (IMF PortWatch)' (ship_calls) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "seaborne_cargo",
+        "message": "Measure 'Estimated seaborne cargo (IMF PortWatch)' (seaborne_cargo) is stale (> 14 days since 2025-12-31)."
       }
     ]
   },
@@ -3620,6 +4128,44 @@
     "issues": []
   },
   "edition": "public",
+  "compare_family": "Ports",
+  "compare_peers": [
+    {
+      "slug": "netherlands-port-of-rotterdam",
+      "name": "Port of Rotterdam Authority",
+      "country": "Netherlands",
+      "href": "/compare/uae-jebel-ali/netherlands-port-of-rotterdam",
+      "brief_href": "/compare/uae-jebel-ali/netherlands-port-of-rotterdam/brief"
+    },
+    {
+      "slug": "belgium-antwerp-bruges",
+      "name": "Port of Antwerp-Bruges",
+      "country": "Belgium",
+      "href": "/compare/uae-jebel-ali/belgium-antwerp-bruges",
+      "brief_href": "/compare/uae-jebel-ali/belgium-antwerp-bruges/brief"
+    },
+    {
+      "slug": "germany-hamburg",
+      "name": "Port of Hamburg (HPA & HHLA)",
+      "country": "Germany",
+      "href": "/compare/uae-jebel-ali/germany-hamburg",
+      "brief_href": "/compare/uae-jebel-ali/germany-hamburg/brief"
+    },
+    {
+      "slug": "us-port-of-la",
+      "name": "Port of Los Angeles",
+      "country": "United States",
+      "href": "/compare/uae-jebel-ali/us-port-of-la",
+      "brief_href": "/compare/uae-jebel-ali/us-port-of-la/brief"
+    },
+    {
+      "slug": "singapore-port",
+      "name": "Port of Singapore (MPA & PSA)",
+      "country": "Singapore",
+      "href": "/compare/uae-jebel-ali/singapore-port",
+      "brief_href": "/compare/uae-jebel-ali/singapore-port/brief"
+    }
+  ],
   "research": {
     "tech:multimodal-route-and-network-optimization-engines-5944c674-13fb-4fdf-8681-8c7a521c88e5": {
       "level": 7,
@@ -5061,6 +5607,18 @@
             "title": "White Martins lança primeira planta de hidrogênio verde do Sudeste"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Hydrogen has always been an intriguing possible replacement for fossil fuels.",
+          "verdict": "miss",
+          "about": {
+            "title": "Green hydrogen",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2021-006"
+        }
       ]
     },
     "tech:grid-forming-inverters-046bb48b-2274-4444-a159-6f5ed0a9f1f4": {
@@ -5526,6 +6084,18 @@
             "url": "https://imarest.org/resource/rotor-sails-put-a-new-spin-on-flettner.html",
             "title": "Rotor sails put a new spin on Flettner"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "With shipping being such a large part of global trade, many ships are looking to reduce their carbon footprint due to new carbon efficiency regulations.",
+          "verdict": null,
+          "about": {
+            "title": "Ocean",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-351"
         }
       ]
     },
@@ -6234,6 +6804,38 @@
             "title": "Sneak peek: #transparencyinfashion launching May 2017"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Tracking and verifying provenance in supply chains is becoming a critical component for supply chain operations.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Supply Chain Verification",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-357"
+        },
+        {
+          "year": 2023,
+          "statement": "Information being passed along the supply chain about processes is now documented by a new digital exchange— the digital passport.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Digital Passports and Smart Contracts",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-567"
+        },
+        {
+          "year": 2023,
+          "statement": "Consumers are selecting goods based on if their values align with a company and manufacturer, and part of their calculation involves the supply chain.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Technology-Assisted Supply Chain Transparency",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-582"
+        }
       ]
     },
     "tech:teleoperation-control-centers-2815a446-6543-482a-a21f-6d34d8293faf": {
@@ -6288,6 +6890,28 @@
             "url": "https://waymo.com/blog/shorts/advice-not-control-the-role-of-remote-assistance/",
             "title": "Advice, not control: the role of remote assistance"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "Drone Operation Centers",
+          "verdict": "persisted",
+          "about": {
+            "title": "Drone Operation Centers",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-116"
+        },
+        {
+          "year": 2020,
+          "statement": "Drone Operation Centers",
+          "verdict": "faded",
+          "about": {
+            "title": "Drone Operation Centers",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-183"
         }
       ]
     },
@@ -6378,113 +7002,70 @@
         }
       ]
     },
-    "tech:blockchain-traceability-platforms-d9bcc011-2b5e-405c-a47b-1a4c6520cacd": {
-      "level": 8,
-      "explainer": "blockchain-traceability-platforms",
+    "tech:decentralized-product-passports-for-garment-traceability-27a3d4ec-c42b-47ca-9183-c4d56a121384": {
+      "level": 7,
+      "explainer": "decentralized-product-passports-for-garment-traceability",
       "explainer_text": {
-        "headline": "Each stage of a product's journey is written into a shared record that resists tampering.",
-        "caption": "Claims about a product can be checked back to its origin, and affected batches can be identified quickly."
+        "headline": "Each step in a garment's life adds a linked record to a shared, distributed ledger.",
+        "caption": "The history resists tampering, so authorized parties can check authenticity and sustainability claims against it."
       },
       "description": [
-        "Blockchain traceability platforms use distributed ledgers to keep tamper-proof records of product journeys through supply chains, from origin to consumer. Brands can use these records to prove claims on ethical labor, sustainable materials and environmental impact, and consumers can verify the story behind their purchases. When contamination or defects are found, companies can trace the affected batches within hours rather than weeks.",
-        "Regulation is adding pressure for supply chain records: the EU Digital Product Passport regulation requires increased traceability. The textile requirements are not yet in force, because the Commission plans to adopt the ESPR textiles delegated act, which sets textile DPP requirements, in Q4 2027.",
-        "By 2022, several major food retailers had implemented pilot programs that tracked produce from farms through distribution centres. Adoption faces challenges in data entry complexity, cost, and the need for all supply chain participants to take part. As of 2026, standardisation and interoperability between blockchain networks also remain open challenges."
+        "Decentralized product passports leverage blockchain or distributed ledger technology to create secure, digital identities for garments. These immutable records detail a product's entire lifecycle, from sourcing raw materials through manufacturing, distribution, and ownership changes. Cryptographically secured and distributed, these digital passports are resistant to tampering and accessible to authorized parties.",
+        "This technology is crucial for verifying supply chain transparency and product authenticity, addressing issues like counterfeiting and opaque practices prevalent in the fashion industry. By offering verifiable data, decentralized passports empower consumers to confirm sustainability and ethical production claims. They also support circular economy models by tracking items through resale and recycling processes. The upcoming EU Digital Product Passport regulation for textiles, effective in 2026, is a significant catalyst for industry-wide adoption.",
+        "While essential for brands demonstrating ethical and sustainable commitments and for informed consumer choices, implementation faces hurdles. These include the complexity of data input, the necessity for full supply chain participation, and concerns regarding data privacy and access. As these challenges are overcome and regulatory mandates take effect, decentralized product passports are poised to fundamentally alter how fashion products are tracked, validated, and valued throughout their existence."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "2015-09-21",
-          "event": "Provenance published a white paper proposing a blockchain-based digital passport per product, to trace certifications and product information through supply chains.",
+          "reached_on": "2015",
+          "event": "Project Provenance published a whitepaper proposing blockchain-based digital 'passports' for physical products to prove authenticity and origin, with examples including fabric and jeans.",
           "confidence": "medium",
           "source": {
-            "url": "https://provenance.org/whitepaper",
-            "title": "Project Provenance white paper"
+            "url": "https://www.provenance.org/whitepaper",
+            "title": "Provenance whitepaper (Thought Leadership)"
           }
         },
         {
-          "level": 4,
-          "reached_on": "2016-01",
-          "event": "Provenance said it had built proofs of concept on Ethereum and a chain-of-custody prototype with Omni on the Bitcoin blockchain, ahead of its Indonesian fish pilot.",
-          "confidence": "low",
+          "level": 5,
+          "reached_on": "2016-10-18",
+          "event": "Babyghost and VeChain showed 20 garment looks with embedded NFC chips holding keys checked against the blockchain, plus 80 tagged handbags, at Shanghai Fashion Week.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.ibtimes.co.uk/provenance-has-big-year-ahead-delivering-supply-chain-transparency-bitcoin-ethereum-1537237",
-            "title": "Provenance has big year ahead delivering supply chain transparency with Bitcoin and Ethereum"
+            "url": "https://bitcoinmagazine.com/culture/babyghost-and-vechain-fashion-on-the-blockchain-1476807653",
+            "title": "Babyghost and VeChain: Fashion on the Blockchain"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-05-11",
+          "event": "Provenance and designer Martine Jarlgaard showed a garment with a blockchain token and QR/NFC label tracing it from farm to finished item at the Copenhagen Fashion Summit.",
+          "confidence": "high",
+          "source": {
+            "url": "https://cointelegraph.com/news/blockchain-startup-teams-up-with-london-designer-to-transform-fashion-industry",
+            "title": "Blockchain startup teams up with London designer to transform fashion industry"
           }
         },
         {
           "level": 7,
-          "reached_on": "2016-01",
-          "event": "Provenance ran a Jan-Jun 2016 pilot with Indonesian fishermen and seafood companies. Fishermen registered tuna catches by SMS as blockchain assets, tracked to the export stage. Humanity United and others supported it.",
+          "reached_on": "2019-09-05",
+          "event": "Lenzing, TextileGenesis, WWF and Hong Kong brand Chicks ran a pilot following 49 garment SKUs (about 25,000 pieces) from fibre to retail, using blockchain fibrecoins. Shoppers could scan a barcode at the point of sale.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.provenance.org/tracking-tuna-on-the-blockchain",
-            "title": "Tracking tuna on the blockchain"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-10-08",
-          "event": "IBM announced general availability of IBM Food Trust, a blockchain food traceability network sold as a subscription from $100 a month, with Carrefour, Topco and Wakefern joining.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://siliconangle.com/2018/10/08/ibm-food-trust-commercial-blockchain-launch-links-food-safety-farm-dinner-table/",
-            "title": "IBM Food Trust commercial blockchain launch links food safety from farm to dinner table"
+            "url": "https://innovationintextiles.com/lenzing-presents-first-blockchain-pilot-project",
+            "title": "Lenzing presents first blockchain pilot project"
           }
         }
-      ]
-    },
-    "tech:blockchain-traceability-platforms-2b50e85f-7ad6-48aa-bb33-ba6a48009a96": {
-      "level": 8,
-      "explainer": "blockchain-traceability-platforms",
-      "explainer_text": {
-        "headline": "Each stage of a product's journey is written into a shared record that resists tampering.",
-        "caption": "Claims about a product can be checked back to its origin, and affected batches can be identified quickly."
-      },
-      "description": [
-        "Blockchain traceability platforms use distributed ledgers to keep tamper-proof records of product journeys through supply chains, from origin to consumer. Brands can use these records to prove claims on ethical labor, sustainable materials and environmental impact, and consumers can verify the story behind their purchases. When contamination or defects are found, companies can trace the affected batches within hours rather than weeks.",
-        "Regulation is adding pressure for supply chain records: the EU Digital Product Passport regulation requires increased traceability. The textile requirements are not yet in force, because the Commission plans to adopt the ESPR textiles delegated act, which sets textile DPP requirements, in Q4 2027.",
-        "By 2022, several major food retailers had implemented pilot programs that tracked produce from farms through distribution centres. Adoption faces challenges in data entry complexity, cost, and the need for all supply chain participants to take part. As of 2026, standardisation and interoperability between blockchain networks also remain open challenges."
       ],
-      "history": [
+      "forecasts": [
         {
-          "level": 2,
-          "reached_on": "2015-09-21",
-          "event": "Provenance published a white paper proposing a blockchain-based digital passport per product, to trace certifications and product information through supply chains.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://provenance.org/whitepaper",
-            "title": "Project Provenance white paper"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2016-01",
-          "event": "Provenance said it had built proofs of concept on Ethereum and a chain-of-custody prototype with Omni on the Bitcoin blockchain, ahead of its Indonesian fish pilot.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.ibtimes.co.uk/provenance-has-big-year-ahead-delivering-supply-chain-transparency-bitcoin-ethereum-1537237",
-            "title": "Provenance has big year ahead delivering supply chain transparency with Bitcoin and Ethereum"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016-01",
-          "event": "Provenance ran a Jan-Jun 2016 pilot with Indonesian fishermen and seafood companies. Fishermen registered tuna catches by SMS as blockchain assets, tracked to the export stage. Humanity United and others supported it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.provenance.org/tracking-tuna-on-the-blockchain",
-            "title": "Tracking tuna on the blockchain"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2018-10-08",
-          "event": "IBM announced general availability of IBM Food Trust, a blockchain food traceability network sold as a subscription from $100 a month, with Carrefour, Topco and Wakefern joining.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://siliconangle.com/2018/10/08/ibm-food-trust-commercial-blockchain-launch-links-food-safety-farm-dinner-table/",
-            "title": "IBM Food Trust commercial blockchain launch links food safety from farm to dinner table"
-          }
+          "year": 2023,
+          "statement": "Information being passed along the supply chain about processes is now documented by a new digital exchange— the digital passport.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Digital Passports and Smart Contracts",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-567"
         }
       ]
     },
@@ -6605,70 +7186,217 @@
         }
       ]
     },
-    "tech:decentralized-product-passports-for-garment-traceability-27a3d4ec-c42b-47ca-9183-c4d56a121384": {
-      "level": 7,
-      "explainer": "decentralized-product-passports-for-garment-traceability",
+    "tech:blockchain-traceability-platforms-d9bcc011-2b5e-405c-a47b-1a4c6520cacd": {
+      "level": 8,
+      "explainer": "blockchain-traceability-platforms",
       "explainer_text": {
-        "headline": "Each step in a garment's life adds a linked record to a shared, distributed ledger.",
-        "caption": "The history resists tampering, so authorized parties can check authenticity and sustainability claims against it."
+        "headline": "Each stage of a product's journey is written into a shared record that resists tampering.",
+        "caption": "Claims about a product can be checked back to its origin, and affected batches can be identified quickly."
       },
       "description": [
-        "Decentralized product passports leverage blockchain or distributed ledger technology to create secure, digital identities for garments. These immutable records detail a product's entire lifecycle, from sourcing raw materials through manufacturing, distribution, and ownership changes. Cryptographically secured and distributed, these digital passports are resistant to tampering and accessible to authorized parties.",
-        "This technology is crucial for verifying supply chain transparency and product authenticity, addressing issues like counterfeiting and opaque practices prevalent in the fashion industry. By offering verifiable data, decentralized passports empower consumers to confirm sustainability and ethical production claims. They also support circular economy models by tracking items through resale and recycling processes. The upcoming EU Digital Product Passport regulation for textiles, effective in 2026, is a significant catalyst for industry-wide adoption.",
-        "While essential for brands demonstrating ethical and sustainable commitments and for informed consumer choices, implementation faces hurdles. These include the complexity of data input, the necessity for full supply chain participation, and concerns regarding data privacy and access. As these challenges are overcome and regulatory mandates take effect, decentralized product passports are poised to fundamentally alter how fashion products are tracked, validated, and valued throughout their existence."
+        "Blockchain traceability platforms use distributed ledgers to keep tamper-proof records of product journeys through supply chains, from origin to consumer. Brands can use these records to prove claims on ethical labor, sustainable materials and environmental impact, and consumers can verify the story behind their purchases. When contamination or defects are found, companies can trace the affected batches within hours rather than weeks.",
+        "Regulation is adding pressure for supply chain records: the EU Digital Product Passport regulation requires increased traceability. The textile requirements are not yet in force, because the Commission plans to adopt the ESPR textiles delegated act, which sets textile DPP requirements, in Q4 2027.",
+        "By 2022, several major food retailers had implemented pilot programs that tracked produce from farms through distribution centres. Adoption faces challenges in data entry complexity, cost, and the need for all supply chain participants to take part. As of 2026, standardisation and interoperability between blockchain networks also remain open challenges."
       ],
       "history": [
         {
           "level": 2,
-          "reached_on": "2015",
-          "event": "Project Provenance published a whitepaper proposing blockchain-based digital 'passports' for physical products to prove authenticity and origin, with examples including fabric and jeans.",
+          "reached_on": "2015-09-21",
+          "event": "Provenance published a white paper proposing a blockchain-based digital passport per product, to trace certifications and product information through supply chains.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.provenance.org/whitepaper",
-            "title": "Provenance whitepaper (Thought Leadership)"
+            "url": "https://provenance.org/whitepaper",
+            "title": "Project Provenance white paper"
           }
         },
         {
-          "level": 5,
-          "reached_on": "2016-10-18",
-          "event": "Babyghost and VeChain showed 20 garment looks with embedded NFC chips holding keys checked against the blockchain, plus 80 tagged handbags, at Shanghai Fashion Week.",
-          "confidence": "medium",
+          "level": 4,
+          "reached_on": "2016-01",
+          "event": "Provenance said it had built proofs of concept on Ethereum and a chain-of-custody prototype with Omni on the Bitcoin blockchain, ahead of its Indonesian fish pilot.",
+          "confidence": "low",
           "source": {
-            "url": "https://bitcoinmagazine.com/culture/babyghost-and-vechain-fashion-on-the-blockchain-1476807653",
-            "title": "Babyghost and VeChain: Fashion on the Blockchain"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-05-11",
-          "event": "Provenance and designer Martine Jarlgaard showed a garment with a blockchain token and QR/NFC label tracing it from farm to finished item at the Copenhagen Fashion Summit.",
-          "confidence": "high",
-          "source": {
-            "url": "https://cointelegraph.com/news/blockchain-startup-teams-up-with-london-designer-to-transform-fashion-industry",
-            "title": "Blockchain startup teams up with London designer to transform fashion industry"
+            "url": "https://www.ibtimes.co.uk/provenance-has-big-year-ahead-delivering-supply-chain-transparency-bitcoin-ethereum-1537237",
+            "title": "Provenance has big year ahead delivering supply chain transparency with Bitcoin and Ethereum"
           }
         },
         {
           "level": 7,
-          "reached_on": "2019-09-05",
-          "event": "Lenzing, TextileGenesis, WWF and Hong Kong brand Chicks ran a pilot following 49 garment SKUs (about 25,000 pieces) from fibre to retail, using blockchain fibrecoins. Shoppers could scan a barcode at the point of sale.",
+          "reached_on": "2016-01",
+          "event": "Provenance ran a Jan-Jun 2016 pilot with Indonesian fishermen and seafood companies. Fishermen registered tuna catches by SMS as blockchain assets, tracked to the export stage. Humanity United and others supported it.",
           "confidence": "medium",
           "source": {
-            "url": "https://innovationintextiles.com/lenzing-presents-first-blockchain-pilot-project",
-            "title": "Lenzing presents first blockchain pilot project"
+            "url": "https://www.provenance.org/tracking-tuna-on-the-blockchain",
+            "title": "Tracking tuna on the blockchain"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-10-08",
+          "event": "IBM announced general availability of IBM Food Trust, a blockchain food traceability network sold as a subscription from $100 a month, with Carrefour, Topco and Wakefern joining.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://siliconangle.com/2018/10/08/ibm-food-trust-commercial-blockchain-launch-links-food-safety-farm-dinner-table/",
+            "title": "IBM Food Trust commercial blockchain launch links food safety from farm to dinner table"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2023,
-          "statement": "Information being passed along the supply chain about processes is now documented by a new digital exchange— the digital passport.",
+          "year": 2022,
+          "statement": "Distributed ledger technologies are changing the nature of doing business and helping companies reimagine how they manage tangible and digital assets",
           "verdict": "renamed",
           "about": {
-            "title": "Digital Passports and Smart Contracts",
+            "title": "Blockchain and distributed ledgers",
             "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-567"
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2022-003"
+        },
+        {
+          "year": 2022,
+          "statement": "Tracking and verifying provenance in supply chains is becoming a critical component for supply chain operations.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Supply Chain Verification",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-357"
+        },
+        {
+          "year": 2023,
+          "statement": "Blockchain applications will alter the food and agricultural industries as Web3 technologies improve provenance validation and tracing.",
+          "verdict": "faded",
+          "about": {
+            "title": "Improved Food Provenance Validation",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-254"
+        },
+        {
+          "year": 2024,
+          "statement": "Track and trace solutions let organizations and customers track movement at every stage of the supply chain, helping manage uncertainty and disruptions in real time.",
+          "verdict": null,
+          "about": {
+            "title": "Visibility Track and Trace",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-667"
+        },
+        {
+          "year": 2025,
+          "statement": "True traceability is happening throughout supply chains, for upto-date tracking of movements and an understanding of where materials originated.",
+          "verdict": null,
+          "about": {
+            "title": "Visibility Track and Trace",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-648"
+        }
+      ]
+    },
+    "tech:blockchain-traceability-platforms-2b50e85f-7ad6-48aa-bb33-ba6a48009a96": {
+      "level": 8,
+      "explainer": "blockchain-traceability-platforms",
+      "explainer_text": {
+        "headline": "Each stage of a product's journey is written into a shared record that resists tampering.",
+        "caption": "Claims about a product can be checked back to its origin, and affected batches can be identified quickly."
+      },
+      "description": [
+        "Blockchain traceability platforms use distributed ledgers to keep tamper-proof records of product journeys through supply chains, from origin to consumer. Brands can use these records to prove claims on ethical labor, sustainable materials and environmental impact, and consumers can verify the story behind their purchases. When contamination or defects are found, companies can trace the affected batches within hours rather than weeks.",
+        "Regulation is adding pressure for supply chain records: the EU Digital Product Passport regulation requires increased traceability. The textile requirements are not yet in force, because the Commission plans to adopt the ESPR textiles delegated act, which sets textile DPP requirements, in Q4 2027.",
+        "By 2022, several major food retailers had implemented pilot programs that tracked produce from farms through distribution centres. Adoption faces challenges in data entry complexity, cost, and the need for all supply chain participants to take part. As of 2026, standardisation and interoperability between blockchain networks also remain open challenges."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2015-09-21",
+          "event": "Provenance published a white paper proposing a blockchain-based digital passport per product, to trace certifications and product information through supply chains.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://provenance.org/whitepaper",
+            "title": "Project Provenance white paper"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2016-01",
+          "event": "Provenance said it had built proofs of concept on Ethereum and a chain-of-custody prototype with Omni on the Bitcoin blockchain, ahead of its Indonesian fish pilot.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.ibtimes.co.uk/provenance-has-big-year-ahead-delivering-supply-chain-transparency-bitcoin-ethereum-1537237",
+            "title": "Provenance has big year ahead delivering supply chain transparency with Bitcoin and Ethereum"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-01",
+          "event": "Provenance ran a Jan-Jun 2016 pilot with Indonesian fishermen and seafood companies. Fishermen registered tuna catches by SMS as blockchain assets, tracked to the export stage. Humanity United and others supported it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.provenance.org/tracking-tuna-on-the-blockchain",
+            "title": "Tracking tuna on the blockchain"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2018-10-08",
+          "event": "IBM announced general availability of IBM Food Trust, a blockchain food traceability network sold as a subscription from $100 a month, with Carrefour, Topco and Wakefern joining.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://siliconangle.com/2018/10/08/ibm-food-trust-commercial-blockchain-launch-links-food-safety-farm-dinner-table/",
+            "title": "IBM Food Trust commercial blockchain launch links food safety from farm to dinner table"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Distributed ledger technologies are changing the nature of doing business and helping companies reimagine how they manage tangible and digital assets",
+          "verdict": "renamed",
+          "about": {
+            "title": "Blockchain and distributed ledgers",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2022-003"
+        },
+        {
+          "year": 2022,
+          "statement": "Tracking and verifying provenance in supply chains is becoming a critical component for supply chain operations.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Supply Chain Verification",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-357"
+        },
+        {
+          "year": 2023,
+          "statement": "Blockchain applications will alter the food and agricultural industries as Web3 technologies improve provenance validation and tracing.",
+          "verdict": "faded",
+          "about": {
+            "title": "Improved Food Provenance Validation",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-254"
+        },
+        {
+          "year": 2024,
+          "statement": "Track and trace solutions let organizations and customers track movement at every stage of the supply chain, helping manage uncertainty and disruptions in real time.",
+          "verdict": null,
+          "about": {
+            "title": "Visibility Track and Trace",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-667"
+        },
+        {
+          "year": 2025,
+          "statement": "True traceability is happening throughout supply chains, for upto-date tracking of movements and an understanding of where materials originated.",
+          "verdict": null,
+          "about": {
+            "title": "Visibility Track and Trace",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-648"
         }
       ]
     }
