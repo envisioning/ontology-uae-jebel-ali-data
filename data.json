@@ -6761,314 +6761,6 @@
         }
       ]
     },
-    "tech:supply-chain-traceability-platforms-3677c982-3527-46b1-8ebb-b1d48f353a0d": {
-      "level": 7,
-      "explainer": "supply-chain-traceability-platforms",
-      "explainer_text": {
-        "headline": "A tag on the garment links it to a record that grows from raw fiber to the shop.",
-        "caption": "Brands can prove where a garment came from, using data captured and verified along the way and locked into a blockchain record."
-      },
-      "description": [
-        "Digital systems integrate RFID tags, QR codes, and blockchain technology to create immutable records tracking garments from raw material origin through manufacturing, distribution, and retail. These systems capture and verify data about fiber sources, dye chemistry, labor conditions, carbon footprint, and transportation, creating comprehensive digital product passports that travel with physical items.",
-        "This innovation addresses growing regulatory requirements and consumer demand for transparency in fashion supply chains. The EU's Digital Product Passport regulation, set to take effect in 2026, will mandate traceability for textiles, forcing brands to implement these systems. Beyond compliance, traceability platforms enable brands to prove ESG commitments, identify supply chain risks, and respond to consumer inquiries about product origins.",
-        "The technology is becoming a competitive differentiator as consumers increasingly make purchasing decisions based on sustainability and ethical considerations. By providing verifiable proof of responsible sourcing and manufacturing, traceability platforms enable brands to command premium pricing while building trust with conscious consumers and meeting evolving regulatory requirements."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2015-09-21",
-          "event": "Project Provenance published a white paper describing blockchain-based digital passports for physical products in supply chains.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.provenance.org/whitepaper",
-            "title": "Provenance white paper"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2016-06",
-          "event": "Provenance ran a six-month blockchain pilot that tracked tuna from fishermen in Indonesia to export. It used SMS catch registration, factory ERP links and NFC smart stickers tested at a UK supermarket.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.provenance.org/tracking-tuna-on-the-blockchain",
-            "title": "tracking tuna on the blockchain"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-05-11",
-          "event": "Provenance, designer Martine Jarlgaard and the Fashion Innovation Agency showed an alpaca jumper tracked from farm to garment on a blockchain with smart tags at the Copenhagen Fashion Summit.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.provenance.org/news-insights/sneak-peek-transparencyinfashion-launching-may-2017",
-            "title": "Sneak peek: #transparencyinfashion launching May 2017"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2022,
-          "statement": "Tracking and verifying provenance in supply chains is becoming a critical component for supply chain operations.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Supply Chain Verification",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-357"
-        },
-        {
-          "year": 2023,
-          "statement": "Information being passed along the supply chain about processes is now documented by a new digital exchange— the digital passport.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Digital Passports and Smart Contracts",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-567"
-        },
-        {
-          "year": 2023,
-          "statement": "Consumers are selecting goods based on if their values align with a company and manufacturer, and part of their calculation involves the supply chain.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Technology-Assisted Supply Chain Transparency",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-582"
-        }
-      ]
-    },
-    "tech:teleoperation-control-centers-2815a446-6543-482a-a21f-6d34d8293faf": {
-      "level": 8,
-      "explainer": "teleoperation-control-centers",
-      "explainer_text": {
-        "headline": "A remote operator suggests a way through, and the vehicle's own driving system can reject it.",
-        "caption": "One operator can oversee several autonomous vehicles and step in only when a scene such as a construction zone needs human judgment."
-      },
-      "description": [
-        "Teleoperation control centers are remote hubs where human operators monitor and intervene in autonomous vehicle fleets. These centers are crucial for addressing the limitations of current AI systems, which cannot reliably handle every driving scenario. Complex situations like construction zones, adverse weather, ambiguous traffic, and infrastructure failures still require human judgment as a fallback. Operators use interfaces displaying multiple camera feeds, LIDAR data, and predictive paths to oversee multiple vehicles simultaneously, stepping in only when necessary.",
-        "This human-in-the-loop approach allows autonomous fleets to deploy commercially, expanding service areas and operating hours. It is particularly valuable for delivery, robotaxi, and logistics applications, especially in urban environments characterized by complex traffic and unpredictable events. The role of the operator is increasingly advisory, with systems like Waymo's reporting that remote assistance provides suggestions that the autonomous driving system can reject, demonstrating a mature integration of human judgment.",
-        "Deployment has progressed beyond initial pilots, with companies like Waymo operating remote assistance at commercial scale and others establishing dedicated control facilities. These centers are evolving into comprehensive fleet management hubs, handling not only operational oversight but also routing optimization, maintenance coordination, and customer support. As of 2026, teleoperation control centers are a vital infrastructure layer for the widespread adoption of autonomous vehicles."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2015-01-09",
-          "event": "Nissan and NASA announced a five-year partnership to test proof-of-concept remote operation of autonomous vehicles at NASA Ames. The release says testing was planned for late 2015.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://usa.nissannews.com/en-US/releases/nissan-and-nasa-partner-to-jointly-develop-and-deploy-autonomous-drive-vehicles-by-end-of-year",
-            "title": "Nissan and NASA partner to jointly develop and deploy autonomous drive vehicles by end of year"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2017-12-05",
-          "event": "Phantom Auto tests its remote-driving system on a Mountain View residential street: an engineer a few blocks away steers a Lincoln MKZ around a dumpster using a wheel, pedals and camera displays.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://preview-prod.w.sfchronicle.com/news/article/Phantom-Auto-plans-remote-control-centers-for-12408046.php",
-            "title": "Phantom Auto plans remote control centers for driverless cars"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-01-06",
-          "event": "Nissan shows Seamless Autonomous Mobility at CES with a live link to its Silicon Valley research center, where a human mobility manager helps a car through unexpected situations.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://global.nissannews.com/en/releases/seamless-autonomous-mobility-sam-the-ultimate-nissan-intelligent-integration",
-            "title": "Seamless Autonomous Mobility (SAM): The Ultimate Nissan Intelligent Integration"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2026-02-17",
-          "event": "Waymo reports that remote assistance (advice the driving system can accept or reject) runs inside its paid commercial robotaxi service: about 3,000 vehicles, over 400,000 rides a week, about 70 agents on duty.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://waymo.com/blog/shorts/advice-not-control-the-role-of-remote-assistance/",
-            "title": "Advice, not control: the role of remote assistance"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2019,
-          "statement": "Drone Operation Centers",
-          "verdict": "persisted",
-          "about": {
-            "title": "Drone Operation Centers",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-116"
-        },
-        {
-          "year": 2020,
-          "statement": "Drone Operation Centers",
-          "verdict": "faded",
-          "about": {
-            "title": "Drone Operation Centers",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-183"
-        }
-      ]
-    },
-    "tech:ai-supply-chain-orchestration-43b75a10-199b-46be-9506-df072398b9d9": {
-      "level": 7,
-      "explainer": "ai-supply-chain-orchestration",
-      "explainer_text": {
-        "headline": "AI agents turn live data into new logistics plans, with minimal human intervention.",
-        "caption": "During a disruption, the system can reroute shipments and reallocate inventory while meeting cost and service targets."
-      },
-      "description": [
-        "AI Supply Chain Orchestration represents a shift to autonomous, self-optimizing systems that coordinate complex logistics with minimal human intervention. These platforms use advanced machine learning and agentic AI to analyze operational data and make real-time decisions, integrating sources like IoT sensors, weather, and demand predictions. Specialized AI modules handle tasks such as route optimization and carrier selection, coordinated by central layers aligned with business goals.",
-        "The logistics industry faces pressures from rising customer expectations, supply chain volatility, and complex global networks. Traditional methods struggle with rapid responses. AI orchestration enables continuous replanning and adaptation, allowing systems to instantly evaluate scenarios, reroute shipments, and reallocate inventory during disruptions while meeting cost and service targets. This transforms supply chains into adaptive networks and unlocks new business models like dynamic pricing and collaborative logistics.",
-        "Early implementations are emerging in logistics providers and large retailers for specific functions like last-mile delivery. Measurable improvements in cost, inventory, and delivery rates are reported. Broader adoption is anticipated due to trends like IoT proliferation, edge computing, and industry data standards, leading to supply chains that autonomously adapt to changing conditions."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1998-07",
-          "event": "Swaminathan, Smith and Sadeh published a multi-agent framework for modeling supply chain dynamics (reusable agent types, control elements, interaction protocols). It was a design for simulation and decision support.",
-          "confidence": "low",
-          "source": {
-            "url": "https://publications.ri.cmu.edu/modeling-supply-chain-dynamics-a-multiagent-approach",
-            "title": "Modeling Supply Chain Dynamics: A Multiagent Approach"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2003-08",
-          "event": "First Trading Agent Competition for Supply Chain Management (IJCAI, Acapulco). Six autonomous software agents each bought components, scheduled PC assembly and sold to customers in a simulated supply chain. Agents were ranked by profit over 220 simulated days.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://sigecom.hosting.acm.org/exchanges/volume_4/4.3-note.html",
-            "title": "SIGecom Exchanges Vol. 4.3, editor's note on the TAC SCM 2003 papers"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2023-09-22",
-          "event": "AgentChat: a multi-agent collaborative logistics testbed with a physical system (three self-driving robocars on a 2 m x 2 m map) and a digital replica. Agents for orchestrator, trucks, depots and customers coordinate deliveries and carrier collaboration. Shown as a demo.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/2309.12781",
-            "title": "AgentChat: Multi-Agent Collaborative Logistics for Carbon Reduction"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2023-02",
-          "event": "Talking Trucks: decentralized multi-agent order scheduling, evaluated in three real-world field trials with a logistics carrier. TNO ran it with DHL Express, Van Berkel Logistics, SmartPort and TU Delft. Paper dated 2023-02, so trials were earlier.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://aaai.org/?p=58775",
-            "title": "Talking Trucks: Decentralized Collaborative Multi-Agent Order Scheduling for Self-Organizing Logistics (ICAPS 2022)"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "The supply chain and logistics industry needs to rethink AI’s role.",
-          "verdict": "renamed",
-          "about": {
-            "title": "AI Augmented Process Decisions",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-569"
-        },
-        {
-          "year": 2024,
-          "statement": "Supply chain and logistics providers are continuing to harness AI-enhanced automation and AI-augmented decision support solutions to stay ahead and capture value right from day one of implementation.",
-          "verdict": null,
-          "about": {
-            "title": "Augmented & Automated Processes",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-665"
-        },
-        {
-          "year": 2025,
-          "statement": "AI-powered automation is revolutionizing supply chains as it enhances precision, efficiency, and decision-making across logistics, procurement, and operational workflows.",
-          "verdict": null,
-          "about": {
-            "title": "Augmented & Automated Processes",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-646"
-        }
-      ]
-    },
-    "tech:decentralized-product-passports-for-garment-traceability-27a3d4ec-c42b-47ca-9183-c4d56a121384": {
-      "level": 7,
-      "explainer": "decentralized-product-passports-for-garment-traceability",
-      "explainer_text": {
-        "headline": "Each step in a garment's life adds a linked record to a shared, distributed ledger.",
-        "caption": "The history resists tampering, so authorized parties can check authenticity and sustainability claims against it."
-      },
-      "description": [
-        "Decentralized product passports leverage blockchain or distributed ledger technology to create secure, digital identities for garments. These immutable records detail a product's entire lifecycle, from sourcing raw materials through manufacturing, distribution, and ownership changes. Cryptographically secured and distributed, these digital passports are resistant to tampering and accessible to authorized parties.",
-        "This technology is crucial for verifying supply chain transparency and product authenticity, addressing issues like counterfeiting and opaque practices prevalent in the fashion industry. By offering verifiable data, decentralized passports empower consumers to confirm sustainability and ethical production claims. They also support circular economy models by tracking items through resale and recycling processes. The upcoming EU Digital Product Passport regulation for textiles, effective in 2026, is a significant catalyst for industry-wide adoption.",
-        "While essential for brands demonstrating ethical and sustainable commitments and for informed consumer choices, implementation faces hurdles. These include the complexity of data input, the necessity for full supply chain participation, and concerns regarding data privacy and access. As these challenges are overcome and regulatory mandates take effect, decentralized product passports are poised to fundamentally alter how fashion products are tracked, validated, and valued throughout their existence."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2015",
-          "event": "Project Provenance published a whitepaper proposing blockchain-based digital 'passports' for physical products to prove authenticity and origin, with examples including fabric and jeans.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.provenance.org/whitepaper",
-            "title": "Provenance whitepaper (Thought Leadership)"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2016-10-18",
-          "event": "Babyghost and VeChain showed 20 garment looks with embedded NFC chips holding keys checked against the blockchain, plus 80 tagged handbags, at Shanghai Fashion Week.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://bitcoinmagazine.com/culture/babyghost-and-vechain-fashion-on-the-blockchain-1476807653",
-            "title": "Babyghost and VeChain: Fashion on the Blockchain"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-05-11",
-          "event": "Provenance and designer Martine Jarlgaard showed a garment with a blockchain token and QR/NFC label tracing it from farm to finished item at the Copenhagen Fashion Summit.",
-          "confidence": "high",
-          "source": {
-            "url": "https://cointelegraph.com/news/blockchain-startup-teams-up-with-london-designer-to-transform-fashion-industry",
-            "title": "Blockchain startup teams up with London designer to transform fashion industry"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-09-05",
-          "event": "Lenzing, TextileGenesis, WWF and Hong Kong brand Chicks ran a pilot following 49 garment SKUs (about 25,000 pieces) from fibre to retail, using blockchain fibrecoins. Shoppers could scan a barcode at the point of sale.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://innovationintextiles.com/lenzing-presents-first-blockchain-pilot-project",
-            "title": "Lenzing presents first blockchain pilot project"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Information being passed along the supply chain about processes is now documented by a new digital exchange— the digital passport.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Digital Passports and Smart Contracts",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-567"
-        }
-      ]
-    },
     "tech:swarm-robotics-warehousing-51217fa9-2315-4c51-8d40-1078ad5753cd": {
       "level": 8,
       "explainer": "swarm-robotics-warehousing",
@@ -7397,6 +7089,314 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-648"
+        }
+      ]
+    },
+    "tech:decentralized-product-passports-for-garment-traceability-27a3d4ec-c42b-47ca-9183-c4d56a121384": {
+      "level": 7,
+      "explainer": "decentralized-product-passports-for-garment-traceability",
+      "explainer_text": {
+        "headline": "Each step in a garment's life adds a linked record to a shared, distributed ledger.",
+        "caption": "The history resists tampering, so authorized parties can check authenticity and sustainability claims against it."
+      },
+      "description": [
+        "Decentralized product passports leverage blockchain or distributed ledger technology to create secure, digital identities for garments. These immutable records detail a product's entire lifecycle, from sourcing raw materials through manufacturing, distribution, and ownership changes. Cryptographically secured and distributed, these digital passports are resistant to tampering and accessible to authorized parties.",
+        "This technology is crucial for verifying supply chain transparency and product authenticity, addressing issues like counterfeiting and opaque practices prevalent in the fashion industry. By offering verifiable data, decentralized passports empower consumers to confirm sustainability and ethical production claims. They also support circular economy models by tracking items through resale and recycling processes. The upcoming EU Digital Product Passport regulation for textiles, effective in 2026, is a significant catalyst for industry-wide adoption.",
+        "While essential for brands demonstrating ethical and sustainable commitments and for informed consumer choices, implementation faces hurdles. These include the complexity of data input, the necessity for full supply chain participation, and concerns regarding data privacy and access. As these challenges are overcome and regulatory mandates take effect, decentralized product passports are poised to fundamentally alter how fashion products are tracked, validated, and valued throughout their existence."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2015",
+          "event": "Project Provenance published a whitepaper proposing blockchain-based digital 'passports' for physical products to prove authenticity and origin, with examples including fabric and jeans.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.provenance.org/whitepaper",
+            "title": "Provenance whitepaper (Thought Leadership)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2016-10-18",
+          "event": "Babyghost and VeChain showed 20 garment looks with embedded NFC chips holding keys checked against the blockchain, plus 80 tagged handbags, at Shanghai Fashion Week.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://bitcoinmagazine.com/culture/babyghost-and-vechain-fashion-on-the-blockchain-1476807653",
+            "title": "Babyghost and VeChain: Fashion on the Blockchain"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-05-11",
+          "event": "Provenance and designer Martine Jarlgaard showed a garment with a blockchain token and QR/NFC label tracing it from farm to finished item at the Copenhagen Fashion Summit.",
+          "confidence": "high",
+          "source": {
+            "url": "https://cointelegraph.com/news/blockchain-startup-teams-up-with-london-designer-to-transform-fashion-industry",
+            "title": "Blockchain startup teams up with London designer to transform fashion industry"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-09-05",
+          "event": "Lenzing, TextileGenesis, WWF and Hong Kong brand Chicks ran a pilot following 49 garment SKUs (about 25,000 pieces) from fibre to retail, using blockchain fibrecoins. Shoppers could scan a barcode at the point of sale.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://innovationintextiles.com/lenzing-presents-first-blockchain-pilot-project",
+            "title": "Lenzing presents first blockchain pilot project"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Information being passed along the supply chain about processes is now documented by a new digital exchange— the digital passport.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Digital Passports and Smart Contracts",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-567"
+        }
+      ]
+    },
+    "tech:ai-supply-chain-orchestration-43b75a10-199b-46be-9506-df072398b9d9": {
+      "level": 7,
+      "explainer": "ai-supply-chain-orchestration",
+      "explainer_text": {
+        "headline": "AI agents turn live data into new logistics plans, with minimal human intervention.",
+        "caption": "During a disruption, the system can reroute shipments and reallocate inventory while meeting cost and service targets."
+      },
+      "description": [
+        "AI Supply Chain Orchestration represents a shift to autonomous, self-optimizing systems that coordinate complex logistics with minimal human intervention. These platforms use advanced machine learning and agentic AI to analyze operational data and make real-time decisions, integrating sources like IoT sensors, weather, and demand predictions. Specialized AI modules handle tasks such as route optimization and carrier selection, coordinated by central layers aligned with business goals.",
+        "The logistics industry faces pressures from rising customer expectations, supply chain volatility, and complex global networks. Traditional methods struggle with rapid responses. AI orchestration enables continuous replanning and adaptation, allowing systems to instantly evaluate scenarios, reroute shipments, and reallocate inventory during disruptions while meeting cost and service targets. This transforms supply chains into adaptive networks and unlocks new business models like dynamic pricing and collaborative logistics.",
+        "Early implementations are emerging in logistics providers and large retailers for specific functions like last-mile delivery. Measurable improvements in cost, inventory, and delivery rates are reported. Broader adoption is anticipated due to trends like IoT proliferation, edge computing, and industry data standards, leading to supply chains that autonomously adapt to changing conditions."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1998-07",
+          "event": "Swaminathan, Smith and Sadeh published a multi-agent framework for modeling supply chain dynamics (reusable agent types, control elements, interaction protocols). It was a design for simulation and decision support.",
+          "confidence": "low",
+          "source": {
+            "url": "https://publications.ri.cmu.edu/modeling-supply-chain-dynamics-a-multiagent-approach",
+            "title": "Modeling Supply Chain Dynamics: A Multiagent Approach"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2003-08",
+          "event": "First Trading Agent Competition for Supply Chain Management (IJCAI, Acapulco). Six autonomous software agents each bought components, scheduled PC assembly and sold to customers in a simulated supply chain. Agents were ranked by profit over 220 simulated days.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://sigecom.hosting.acm.org/exchanges/volume_4/4.3-note.html",
+            "title": "SIGecom Exchanges Vol. 4.3, editor's note on the TAC SCM 2003 papers"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2023-09-22",
+          "event": "AgentChat: a multi-agent collaborative logistics testbed with a physical system (three self-driving robocars on a 2 m x 2 m map) and a digital replica. Agents for orchestrator, trucks, depots and customers coordinate deliveries and carrier collaboration. Shown as a demo.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/2309.12781",
+            "title": "AgentChat: Multi-Agent Collaborative Logistics for Carbon Reduction"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2023-02",
+          "event": "Talking Trucks: decentralized multi-agent order scheduling, evaluated in three real-world field trials with a logistics carrier. TNO ran it with DHL Express, Van Berkel Logistics, SmartPort and TU Delft. Paper dated 2023-02, so trials were earlier.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://aaai.org/?p=58775",
+            "title": "Talking Trucks: Decentralized Collaborative Multi-Agent Order Scheduling for Self-Organizing Logistics (ICAPS 2022)"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "The supply chain and logistics industry needs to rethink AI’s role.",
+          "verdict": "renamed",
+          "about": {
+            "title": "AI Augmented Process Decisions",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-569"
+        },
+        {
+          "year": 2024,
+          "statement": "Supply chain and logistics providers are continuing to harness AI-enhanced automation and AI-augmented decision support solutions to stay ahead and capture value right from day one of implementation.",
+          "verdict": null,
+          "about": {
+            "title": "Augmented & Automated Processes",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-665"
+        },
+        {
+          "year": 2025,
+          "statement": "AI-powered automation is revolutionizing supply chains as it enhances precision, efficiency, and decision-making across logistics, procurement, and operational workflows.",
+          "verdict": null,
+          "about": {
+            "title": "Augmented & Automated Processes",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-646"
+        }
+      ]
+    },
+    "tech:supply-chain-traceability-platforms-3677c982-3527-46b1-8ebb-b1d48f353a0d": {
+      "level": 7,
+      "explainer": "supply-chain-traceability-platforms",
+      "explainer_text": {
+        "headline": "A tag on the garment links it to a record that grows from raw fiber to the shop.",
+        "caption": "Brands can prove where a garment came from, using data captured and verified along the way and locked into a blockchain record."
+      },
+      "description": [
+        "Digital systems integrate RFID tags, QR codes, and blockchain technology to create immutable records tracking garments from raw material origin through manufacturing, distribution, and retail. These systems capture and verify data about fiber sources, dye chemistry, labor conditions, carbon footprint, and transportation, creating comprehensive digital product passports that travel with physical items.",
+        "This innovation addresses growing regulatory requirements and consumer demand for transparency in fashion supply chains. The EU's Digital Product Passport regulation, set to take effect in 2026, will mandate traceability for textiles, forcing brands to implement these systems. Beyond compliance, traceability platforms enable brands to prove ESG commitments, identify supply chain risks, and respond to consumer inquiries about product origins.",
+        "The technology is becoming a competitive differentiator as consumers increasingly make purchasing decisions based on sustainability and ethical considerations. By providing verifiable proof of responsible sourcing and manufacturing, traceability platforms enable brands to command premium pricing while building trust with conscious consumers and meeting evolving regulatory requirements."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2015-09-21",
+          "event": "Project Provenance published a white paper describing blockchain-based digital passports for physical products in supply chains.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.provenance.org/whitepaper",
+            "title": "Provenance white paper"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2016-06",
+          "event": "Provenance ran a six-month blockchain pilot that tracked tuna from fishermen in Indonesia to export. It used SMS catch registration, factory ERP links and NFC smart stickers tested at a UK supermarket.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.provenance.org/tracking-tuna-on-the-blockchain",
+            "title": "tracking tuna on the blockchain"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-05-11",
+          "event": "Provenance, designer Martine Jarlgaard and the Fashion Innovation Agency showed an alpaca jumper tracked from farm to garment on a blockchain with smart tags at the Copenhagen Fashion Summit.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.provenance.org/news-insights/sneak-peek-transparencyinfashion-launching-may-2017",
+            "title": "Sneak peek: #transparencyinfashion launching May 2017"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Tracking and verifying provenance in supply chains is becoming a critical component for supply chain operations.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Supply Chain Verification",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-357"
+        },
+        {
+          "year": 2023,
+          "statement": "Information being passed along the supply chain about processes is now documented by a new digital exchange— the digital passport.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Digital Passports and Smart Contracts",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-567"
+        },
+        {
+          "year": 2023,
+          "statement": "Consumers are selecting goods based on if their values align with a company and manufacturer, and part of their calculation involves the supply chain.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Technology-Assisted Supply Chain Transparency",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-582"
+        }
+      ]
+    },
+    "tech:teleoperation-control-centers-2815a446-6543-482a-a21f-6d34d8293faf": {
+      "level": 8,
+      "explainer": "teleoperation-control-centers",
+      "explainer_text": {
+        "headline": "A remote operator suggests a way through, and the vehicle's own driving system can reject it.",
+        "caption": "One operator can oversee several autonomous vehicles and step in only when a scene such as a construction zone needs human judgment."
+      },
+      "description": [
+        "Teleoperation control centers are remote hubs where human operators monitor and intervene in autonomous vehicle fleets. These centers are crucial for addressing the limitations of current AI systems, which cannot reliably handle every driving scenario. Complex situations like construction zones, adverse weather, ambiguous traffic, and infrastructure failures still require human judgment as a fallback. Operators use interfaces displaying multiple camera feeds, LIDAR data, and predictive paths to oversee multiple vehicles simultaneously, stepping in only when necessary.",
+        "This human-in-the-loop approach allows autonomous fleets to deploy commercially, expanding service areas and operating hours. It is particularly valuable for delivery, robotaxi, and logistics applications, especially in urban environments characterized by complex traffic and unpredictable events. The role of the operator is increasingly advisory, with systems like Waymo's reporting that remote assistance provides suggestions that the autonomous driving system can reject, demonstrating a mature integration of human judgment.",
+        "Deployment has progressed beyond initial pilots, with companies like Waymo operating remote assistance at commercial scale and others establishing dedicated control facilities. These centers are evolving into comprehensive fleet management hubs, handling not only operational oversight but also routing optimization, maintenance coordination, and customer support. As of 2026, teleoperation control centers are a vital infrastructure layer for the widespread adoption of autonomous vehicles."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2015-01-09",
+          "event": "Nissan and NASA announced a five-year partnership to test proof-of-concept remote operation of autonomous vehicles at NASA Ames. The release says testing was planned for late 2015.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://usa.nissannews.com/en-US/releases/nissan-and-nasa-partner-to-jointly-develop-and-deploy-autonomous-drive-vehicles-by-end-of-year",
+            "title": "Nissan and NASA partner to jointly develop and deploy autonomous drive vehicles by end of year"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2017-12-05",
+          "event": "Phantom Auto tests its remote-driving system on a Mountain View residential street: an engineer a few blocks away steers a Lincoln MKZ around a dumpster using a wheel, pedals and camera displays.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://preview-prod.w.sfchronicle.com/news/article/Phantom-Auto-plans-remote-control-centers-for-12408046.php",
+            "title": "Phantom Auto plans remote control centers for driverless cars"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-01-06",
+          "event": "Nissan shows Seamless Autonomous Mobility at CES with a live link to its Silicon Valley research center, where a human mobility manager helps a car through unexpected situations.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://global.nissannews.com/en/releases/seamless-autonomous-mobility-sam-the-ultimate-nissan-intelligent-integration",
+            "title": "Seamless Autonomous Mobility (SAM): The Ultimate Nissan Intelligent Integration"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2026-02-17",
+          "event": "Waymo reports that remote assistance (advice the driving system can accept or reject) runs inside its paid commercial robotaxi service: about 3,000 vehicles, over 400,000 rides a week, about 70 agents on duty.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://waymo.com/blog/shorts/advice-not-control-the-role-of-remote-assistance/",
+            "title": "Advice, not control: the role of remote assistance"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "Drone Operation Centers",
+          "verdict": "persisted",
+          "about": {
+            "title": "Drone Operation Centers",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-116"
+        },
+        {
+          "year": 2020,
+          "statement": "Drone Operation Centers",
+          "verdict": "faded",
+          "about": {
+            "title": "Drone Operation Centers",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-183"
         }
       ]
     }
