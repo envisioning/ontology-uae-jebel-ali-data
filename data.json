@@ -1916,7 +1916,7 @@
       "canonical_title": "AI Supply Chain Orchestration",
       "canonical_summary": "AI systems autonomously coordinating logistics operations across supply chains",
       "collection_label": null,
-      "metric1": 7,
+      "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:autonomous-supply-chain-ffa611e8-0eab-48f4-970b-078d6bde0bf6",
@@ -3443,7 +3443,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-30T23:08:40.290Z",
+  "built_at": "2026-12-31T09:55:47.820Z",
   "implications": [
     {
       "id": "imp-20261230-unidentified-projectile-reportedly-strikes-vehic",
@@ -3499,7 +3499,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Sustained 6% like-for-like growth outside Jebel Ali keeps DP World's global carrier relationships intact during Gulf rerouting.",
-      "belief_delta": "Previously feared a severe Jebel Ali downturn would strain DP World's carrier leverage and capex capacity; 64.3M global TEUs and 6% non-Jebel Ali growth confirm international diversification cushions Gulf shocks.",
+      "belief_delta": "DP World's volumes outside Jebel Ali grew 6% in the third quarter, which softens the disruption in the Gulf.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3514,7 +3514,7 @@
       ],
       "direction": "threat",
       "impact_summary": "AD Ports Group's record AED 1B Q3 profit strengthens its war chest to expand competing Gulf and international feeder networks.",
-      "belief_delta": "Previously treated Abu Dhabi's port buildout as a longer-term competitive horizon; AD Ports' record AED 1B Q3 profit (+64% YoY) accelerates its capital firepower for rival Gulf and feeder networks.",
+      "belief_delta": "AD Ports' record AED 1B Q3 profit (+64% YoY) accelerates its capital firepower for rival Gulf and feeder networks.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3569,7 +3569,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Duqm's 34,024 Ro-Ro units show automotive and project cargo lines actively testing Arabian Sea alternatives outside Hormuz.",
-      "belief_delta": "Previously focused Hormuz bypass competition solely on container traffic; Duqm handling 34,024 Ro-Ro units shows automotive and project-cargo liners are also shifting outside the Strait.",
+      "belief_delta": "Duqm handling 34,024 Ro-Ro units shows automotive and project-cargo liners are also shifting outside the Strait.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "accepted"
@@ -3638,7 +3638,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Accelerating Fujairah terminals to 18–24 months structurally reduces Jebel Ali's single-chokepoint exposure by anchoring an east-coast Gulf of Oman entry.",
-      "belief_delta": "Previously expected east-coast terminal capacity to take five-plus years to materialize; compressing Fujairah's phased opening to 18–24 months brings dual-coast resilience inside the current planning cycle.",
+      "belief_delta": "Compressing Fujairah's phased opening to 18–24 months brings dual-coast resilience inside the current planning cycle.",
       "changes": [
         {
           "node_id": "loc-fujairah-gateway",
@@ -3687,7 +3687,7 @@
       ],
       "direction": "threat",
       "impact_summary": "A nearly 60% H1 drop in direct maritime TEUs exposes Jebel Ali's geographic vulnerability inside the Strait of Hormuz, unlike open-sea hubs.",
-      "belief_delta": "Previously treated Jebel Ali's inside-the-Gulf geography as a manageable geopolitical tail risk; a nearly 60% H1 maritime TEU drop exposed acute single-chokepoint vulnerability.",
+      "belief_delta": "A nearly 60% H1 maritime TEU drop exposed acute single-chokepoint vulnerability.",
       "changes": [
         {
           "node_id": "off-containers",
@@ -3708,7 +3708,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Persistent Hormuz risk in late 2026 confirms that fast-tracking Fujairah east-coast terminals is a structural necessity, not a temporary hedge.",
-      "belief_delta": "Previously hoped Gulf shipping risk would subside after September oil recovery; Brookings' December warning confirms Fujairah east-coast terminals are a permanent structural necessity rather than a temporary hedge.",
+      "belief_delta": "Traffic through the Strait of Hormuz was still not normal in December 2026, so the terminals on the east coast stay important.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3791,7 +3791,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Khalifa Port's 21.6% surge and climb to 34th globally intensify inter-emirate rivalry for mainline alliances once Gulf traffic recovers.",
-      "belief_delta": "Previously viewed Jebel Ali's 15.6M TEU scale as insulating it from inter-emirate rivalry; Khalifa Port's 21.6% jump to 34th globally proves carrier-backed equity terminals are actively closing the gap.",
+      "belief_delta": "Khalifa Port grew 21.6% and rose five places to 34th in the world.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3826,7 +3826,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Moving 1M+ TEUs overland proves Jebel Ali and JAFZA can retain customs clearance and distribution value even when direct Strait of Hormuz vessel calls drop.",
-      "belief_delta": "Previously assumed a Strait of Hormuz closure would sever JAFZA from global trade flows; moving 1M+ TEUs overland proves Dubai can retain customs and distribution value as a land-bridge hub.",
+      "belief_delta": "DP World moved more than 1 million TEUs over land from the east coast to Jebel Ali between March and October 2026.",
       "changes": [
         {
           "node_id": "off-multimodal",
@@ -3847,7 +3847,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Electronic pre-arrival cargo clearance under Maritime ACI trims dwell times and strengthens Jebel Ali's digital trade edge.",
-      "belief_delta": "Previously relied on post-arrival manifest processing at Jebel Ali; Dubai Customs' Maritime ACI system shifts clearance upstream before vessels berth, tightening Jebel Ali's digital dwell-time advantage.",
+      "belief_delta": "Dubai Customs' Maritime ACI system shifts clearance upstream before vessels berth, tightening Jebel Ali's digital dwell-time advantage.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3890,7 +3890,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Partnering with SHIFFT adds autonomous quay-to-gate transfers alongside BOXBAY, raising terminal productivity ahead of 2027 rollout.",
-      "belief_delta": "Previously focused Jebel Ali's terminal automation roadmap primarily on BOXBAY high-bay stacking; partnering with SHIFFT extends autonomy to quay-to-gate horizontal container transport.",
+      "belief_delta": "Partnering with SHIFFT extends autonomy to quay-to-gate horizontal container transport.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3905,7 +3905,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Sohar's 40.6% container surge highlights both its role as a friendly bypass partner and its emerging risk of retaining diverted transshipment permanently.",
-      "belief_delta": "Previously viewed Oman's Sohar Port mainly as a complementary overflow partner; a 40.6% surge to 967,300 TEUs reveals a real risk that east-coast rivals retain diverted Gulf transshipment permanently.",
+      "belief_delta": "A 40.6% surge to 967,300 TEUs reveals a real risk that east-coast rivals retain diverted Gulf transshipment permanently.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3920,7 +3920,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "A Q1 2027 Suez Canal return restores faster Europe–Middle East mainline transit times, supporting Jebel Ali's post-disruption volume recovery.",
-      "belief_delta": "Previously assumed Red Sea rerouting would persist well into 2027; Hapag-Lloyd's Q1 2027 Suez target opens a faster Europe–Middle East mainline recovery path once Gulf security stabilizes.",
+      "belief_delta": "Hapag-Lloyd's Q1 2027 Suez target opens a faster Europe–Middle East mainline recovery path once Gulf security stabilizes.",
       "time_horizon": "0-12m",
       "confidence": "medium",
       "status": "accepted"
@@ -3933,7 +3933,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:uae-jebel-ali",
-    "checked_at": "2026-12-30T23:08:40.237Z",
+    "checked_at": "2026-12-31T09:55:47.763Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -4073,6 +4073,8 @@
         "caption": "A more accurate forecast lets safety stock be set more precisely, reducing both stockouts and excess inventory."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Demand forecasting models take in past sales, promotions, weather and social media sentiment. They find patterns in these signals and predict demand over different time spans and levels of detail. The forecast then sets safety stock, the buffer held against surprises, and can move stock between warehouses and stores.",
         "The job is to avoid empty shelves while tying up less money in unsold goods. Unlike traditional forecasting, the models weigh many kinds of signals together, which helps when demand swings sharply."
       ],
@@ -4179,6 +4181,9 @@
         "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
       },
       "description": [
+        "It works in realistic test conditions.",
+        "Too early: Cost, Rules.",
+        "No record yet: Adoption, Fiction, Dependencies.",
         "The software collects posts and articles from social networks, messaging apps, news outlets and forums. Network analysis finds accounts that post in step, and language processing traces how a narrative spreads. Machine learning models flag activity that looks inauthentic, which separates orchestrated campaigns from ordinary public discussion.",
         "Defense and government teams use these tools to spot an influence operation before its narrative takes hold, then plan counter-messaging. One approach, called prebunking, shows people a weakened form of a manipulation technique in advance so that they recognize it later."
       ],
@@ -4243,6 +4248,8 @@
         "caption": "Teams can focus on the critical exceptions, which speeds up resolution and reduces costly delays."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
         "A control tower collects data from transport, warehouse and business software, and from sensors on the goods and vehicles. It combines these feeds into one picture across carriers and modes of transport. Using past data and outside factors, it predicts arrival times and marks shipments that are likely to be disrupted.",
         "Logistics teams use the flags to act on exceptions before a delay spreads, for example by rerouting a shipment or moving inventory. This replaces checking separate systems one by one and reacting after something has gone wrong."
       ],
@@ -4297,6 +4304,8 @@
         "caption": "Shippers get instant quotes, and smart contracts automate booking, payment and documents."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "A freight marketplace pools the loads that shippers post with the capacity that carriers offer. Its algorithm pairs them by route, timing and cargo details, and quotes a rate that follows supply and demand. Smart contracts, which are programs that carry out agreed terms, then automate booking, payment and documents.",
         "The job is to find capacity and show prices quickly, without a traditional broker arranging each shipment. Smaller carriers can reach more customers this way and spend less effort on paperwork."
       ],
@@ -4361,6 +4370,8 @@
         "caption": "Software coordinates storage, transport and picking around the clock, though current sites often keep a small crew for exceptions and maintenance."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Automated storage and retrieval systems hold goods in dense racks and fetch them on request. Autonomous mobile robots carry the goods between stations, using sensors and maps of the building to navigate, and robotic arms pick individual items. AI software coordinates these machines and adjusts their tasks as live data about orders and inventory arrives.",
         "Such a site, often called a dark warehouse, is meant to fill orders around the clock and fit more stock into less floor space. Goods travel to the picking point, so nobody has to walk the aisles to collect them."
       ],
@@ -4447,6 +4458,8 @@
         "caption": "Teams can test other routes and find single points of failure while the real network keeps running."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A supply chain digital twin draws data from connected sensors and from business software that manages resources, warehouses and transport. That data keeps a model of the network, from raw materials to retail, in step with operations. Planners can then change conditions in the model, such as closing a port, and study the effects.",
         "Teams use the model to test disruptions and sourcing choices in advance and to find single points of failure. Departments also gain a shared view of the network. Full visibility is limited by the difficulty of connecting data across many separate partners."
       ],
@@ -4593,6 +4606,8 @@
         "caption": "An organization can line up another source or position inventory ahead of a disruption, instead of reacting after it."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Dependencies.",
         "The system gathers news feeds, satellite imagery and official filings, then uses machine learning and language processing to detect early warning signs. It runs many simulated shocks through a model of the organization's own supply network. The results show which dependencies leave that network exposed.",
         "Its job is to give an organization room to act before a disruption arrives. Planners can line up another source or position inventory in advance, where the usual approach reacts after supplies are already hit."
       ],
@@ -4620,13 +4635,15 @@
       ]
     },
     "tech:ai-supply-chain-orchestration-43b75a10-199b-46be-9506-df072398b9d9": {
-      "level": 7,
+      "level": 8,
       "explainer": "ai-supply-chain-orchestration",
       "explainer_text": {
         "headline": "AI agents turn live data into new logistics plans, with minimal human intervention.",
         "caption": "During a disruption, the system can reroute shipments and reallocate inventory while meeting cost and service targets."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Each agent in a supply chain orchestration system handles one task, such as routing, inventory placement, carrier selection or exceptions. A central layer coordinates the agents around business goals. They read shipment, sensor, weather and demand data, simulate possible responses and compare the trade-offs. Chosen actions pass to the systems that execute them, within limits the organization sets.",
         "The job is to replan quickly when a port closes, a storm hits or demand spikes, by rerouting shipments or moving stock. Unlike fixed planning cycles, the agents adjust the plan continuously, while people can keep authority over high-impact decisions."
       ],
@@ -4669,6 +4686,16 @@
           "source": {
             "url": "https://cordis.europa.eu/article/id/88697-feature-stories-intelligent-cargo-for-more-efficient-greener-logistics",
             "title": "Intelligent cargo for more efficient, greener logistics"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2019-10-15",
+          "event": "One Network Enterprises announced availability of a new version of its supply chain network for the logistics industry, powered by NEO intelligent agents, with a control tower that automates issue resolution.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.prnewswire.com/news-releases/one-network-enterprises-delivers-product-and-service-enhancements-to-its-supply-chain-business-network-for-the-logistics-industry-300938495.html",
+            "title": "One Network Enterprises Delivers Product and Service Enhancements to Its Supply Chain Business Network for the Logistics Industry"
           }
         }
       ],
@@ -4713,6 +4740,8 @@
         "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 4.8% of full container terminal facilities worldwide.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A terminal operating system plans and directs each container move from the ship to a chosen slot in the stack. Automated cranes lift the boxes, and driverless vehicles carry them between quay and yard. Sensors, computer vision and machine learning help place containers, adjust the work and predict when equipment needs maintenance.",
         "Automated terminals are for moving more containers and cutting the time ships spend at berth. Unlike manual operations, the machines can work continuously without shift changes, and the software can assign berths ahead of a ship's arrival."
       ],
@@ -4799,6 +4828,8 @@
         "caption": "Stock can be checked near-continuously instead of in periodic batches, and misplaced items can be spotted."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
         "Each drone carries cameras, a radio tag reader and navigation sensors. A method called SLAM builds a map of the warehouse while tracking the drone's position on it. The drone flies along high shelving, reads what is stored there and passes the data to the warehouse management system.",
         "These drones are for cycle counting, the routine checking of stock against records. They allow near-continuous verification instead of periodic manual batches, and can also spot misplaced items or safety hazards."
       ],
@@ -4925,6 +4956,8 @@
         "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 13% of surveyed industrial organizations.",
+        "No record yet: Cost, Dependencies.",
         "The platform watches IT networks and operational technology, the systems that control physical processes, such as industrial control equipment. Machine learning models look for anomalies and attack patterns, and link events on one side with events on the other. The platform then coordinates a response across both, which it can automate.",
         "It catches attacks that pass from digital systems into machinery, and it weighs physical consequences that ordinary IT security does not. The built-in constraint is that a response acts on a running process, so the wrong action can itself compromise safety."
       ],
@@ -5021,6 +5054,8 @@
         "caption": "Operators can answer hostile drones in layers, with jamming or cyber means as soft-kill and lasers or interceptors as hard-kill."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Radar, radio receivers and optical, infrared and acoustic sensors find an aircraft and help tell it apart from birds. Command software combines their readings into one picture for the operator. The response can be jamming the drone's control link, catching it with a net, or destroying it with a laser or interceptor.",
         "These defenses are built in layers because no single method works against every drone. A drone steered through an optical fiber has no radio link, so radio detection and jamming do not work against it."
       ],
@@ -5055,6 +5090,8 @@
         "caption": "Teams can test other routes and find single points of failure while the real network keeps running."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A supply chain digital twin draws data from connected sensors and from business software that manages resources, warehouses and transport. That data keeps a model of the network, from raw materials to retail, in step with operations. Planners can then change conditions in the model, such as closing a port, and study the effects.",
         "Teams use the model to test disruptions and sourcing choices in advance and to find single points of failure. Departments also gain a shared view of the network. Full visibility is limited by the difficulty of connecting data across many separate partners."
       ],
@@ -5201,6 +5238,8 @@
         "caption": "Potential violations trigger alerts and reports for auditors, though cutting false positives remains a challenge."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "An automated compliance system continuously reads transactions, documents, communications and operating records. Machine learning and natural language processing compare this material with the relevant rules and internal policies, and pick out potential violations. The software then raises an alert or writes a report for auditors. Where the governing framework allows it, the system also corrects the issue itself.",
         "The job is to check work as it happens, where manual review samples it through periodic audits. Its limit is context: a rule or a record whose meaning depends on nuance can be misread, so the software may flag activity that breaks nothing."
       ],
@@ -5297,6 +5336,8 @@
         "caption": "The same ground parks and shades the car and charges an EV where the power is made, alongside on-site battery storage."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "Photovoltaic panels on a canopy above the parking spaces turn sunlight into electricity. Sunlight that would otherwise heat the cars becomes power, and the vehicles sit in the shade. The canopy can connect to electric vehicle chargers and to batteries on the same site, which store power for later use.",
         "These canopies make one piece of ground serve for both parking and power generation, so they need no extra land as a solar farm does. They also let vehicles charge where the electricity is made."
       ],
@@ -5371,6 +5412,8 @@
         "caption": "Teams can test other routes and find single points of failure while the real network keeps running."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A supply chain digital twin draws data from connected sensors and from business software that manages resources, warehouses and transport. That data keeps a model of the network, from raw materials to retail, in step with operations. Planners can then change conditions in the model, such as closing a port, and study the effects.",
         "Teams use the model to test disruptions and sourcing choices in advance and to find single points of failure. Departments also gain a shared view of the network. Full visibility is limited by the difficulty of connecting data across many separate partners."
       ],
@@ -5517,6 +5560,8 @@
         "caption": "It can be deployed without floor modifications, so a factory or warehouse can be reconfigured quickly."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers.",
         "An autonomous mobile robot reads its surroundings with lidar (laser ranging), cameras and ultrasonic sensors. A method called simultaneous localization and mapping builds and updates a map while working out the robot's position on it. Onboard computers plan routes around people and moved stock, and fleet software assigns tasks and manages traffic.",
         "The robots carry pallets, bring goods to pickers and check inventory, leaving judgment tasks to workers. Automated guided vehicles follow strips or wires in the floor, but these robots let a site change layout without altering the floor."
       ],
@@ -5628,83 +5673,46 @@
     "tech:gnss-anti-spoofing-navigation-c2f976a2-84a6-4a6a-ac4c-2565a99a3aef": {
       "level": 8,
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Resilient receivers defend weak satellite signals against jamming, which blocks them with noise, and spoofing, which fakes them to give a wrong position or time. Antennas with multiple elements steer away from interference, while receivers check that signals are authentic. Crews and onboard systems can fall back on inertial sensors, radar and ground radio beacons.",
         "The goal is safe navigation when satellite signals alone cannot be trusted. Signal authentication does not stop jamming, and it protects only the signals that carry it."
       ]
     },
-    "tech:generative-ai-for-supply-chain-planning-d8366be5-c7af-4298-948f-23db856c83a6": {
-      "level": 7,
-      "explainer": "generative-ai-for-supply-chain-planning",
+    "tech:automated-freight-conveyor-corridor-88f87ded-f15b-448e-adbd-1b16a6351fda": {
+      "level": 4,
+      "explainer": "automated-freight-conveyor-corridor",
       "explainer_text": {
-        "headline": "A language model reads separate logistics data streams together and writes out what a planner can use.",
-        "caption": "Forecasts, risk assessments and procurement drafts can arrive faster, though fully autonomous operation still needs more work."
+        "headline": "A proposed freight lane would carry containers between cities on automated electric shuttles, with no drivers.",
+        "caption": "Cargo could move day and night, and Japan's proposed Autoflow-Road targets partial operation in the mid-2030s."
       },
       "description": [
-        "A language model takes in historical records, supplier messages, market trends and sensor feeds from across the supply chain. It looks for patterns in these streams and writes out what it finds, such as a demand forecast or a risk assessment. Planners can also ask it questions in ordinary language, for example about inventory.",
-        "The system helps planners compare scenarios, draft procurement documents and decide when to replenish stock. During a disruption, it assesses the likely impact and proposes ways to reduce the damage."
+        "Its parts work together in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
+        "A freight conveyor corridor carries cargo on belts, linear-motor tracks or self-driving pallet shuttles, kept separate from other traffic. The route can be enclosed, run along a highway median or pass through tunnels. Pallets or containers travel between places such as seaports, factories and inland rail terminals.",
+        "Such corridors take heavy, repetitive cargo flows off public roads and can run day and night with electric power. The design is limited to fixed routes on reserved land and works best with standard container formats."
       ],
       "history": [
         {
-          "level": 3,
-          "reached_on": "2018-01-10",
-          "event": "Amazon India and IISc researchers trained a GAN on real e-commerce orders to generate plausible new orders, and used the generated orders to estimate seasonal demand for new products.",
-          "confidence": "medium",
+          "level": 2,
+          "reached_on": "1997",
+          "event": "The Dutch OLS-ASH project designed a highly automated underground freight system: 16 to 25 km of tubes, 200 to 400 AGVs, linking Schiphol Airport, Aalsmeer and Hoofddorp. Simulation design work ran from 1997.",
+          "confidence": "low",
           "source": {
-            "url": "https://ar5iv.labs.arxiv.org/html/1801.03244",
-            "title": null
+            "url": "https://ideas.repec.org/a/inm/orinte/v32y2002i4p1-19.html",
+            "title": "Using Simulation to Design an Automated Underground System for Transporting Freight Around Schiphol Airport"
           }
         },
         {
           "level": 4,
-          "reached_on": "2020-02-28",
-          "event": "Zhao and You combined a GAN that learns demand distributions from historical data with a chance-constrained optimization model, and ran the joined system on a biofuel supply chain case study in Illinois.",
+          "reached_on": "2001",
+          "event": "TU Delft researchers report testing the event-based logistic control for the Schiphol underground freight system with simulation, scale models and equipment prototypes, and say it performed well.",
           "confidence": "medium",
           "source": {
-            "url": "https://arxiv.org/abs/2002.12486",
-            "title": "Distributionally Robust Chance Constrained Programming with Generative Adversarial Networks (GANs)"
+            "url": "https://manuscript.isc.ac/Inventory/49/1751933.htm",
+            "title": "Logistic control for fully automated large scale freight transport systems: event based control for the underground logistic system Schiphol (IEEE ITSC 2001)"
           }
-        },
-        {
-          "level": 6,
-          "reached_on": "2023-03-16",
-          "event": "Microsoft launched Copilot in Microsoft Supply Chain Center as a preview (free trial and waitlist). It uses generative AI to draft contextual emails to suppliers about disruptions.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it/2023/03/16/optimizing-supply-chain-performance-through-collaboration-using-generative-ai/",
-            "title": "Optimizing supply chain performance through collaboration using generative AI"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2024-06-18",
-          "event": "National Instruments took part in the beta of Kinaxis Maestro's generative AI intelligent assistant and reported large time savings, before launch.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.kinaxis.com/en/node/4535",
-            "title": "Kinaxis press release introducing Maestro (generative AI assistant)"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Generalizing AI explores how a new category of AI—spurred on by foundation models and large language models—is becoming table stakes for any business operating in tomorrow’s market.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Foundation models and generative AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2023-003"
-        },
-        {
-          "year": 2025,
-          "statement": "As gen AI becomes central to enterprise tech, development costs plummet, new systems abound, and digital agents gain autonomy—transforming applications as we know them.",
-          "verdict": null,
-          "about": {
-            "title": "Generative AI in enterprise systems and AI agents",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2025-001"
         }
       ]
     },
@@ -5716,6 +5724,8 @@
         "caption": "The network adjusts its own routing, while blockchain keeps a transparent record of what happens."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors and connected devices along an autonomous supply chain report on goods and operations as events happen. AI analyzes these readings to decide what to buy, how to route shipments and how much stock to hold. A blockchain, a shared ledger, records transactions, and smart contracts, programs stored on it, carry some out automatically.",
         "The aim is to anticipate bottlenecks, redirect shipments and adjust stock as demand shifts. That matters most for perishable goods, just-in-time manufacturing and complex supplier networks."
       ],
@@ -5794,39 +5804,111 @@
         }
       ]
     },
-    "tech:automated-freight-conveyor-corridor-88f87ded-f15b-448e-adbd-1b16a6351fda": {
-      "level": 4,
-      "explainer": "automated-freight-conveyor-corridor",
+    "tech:generative-ai-for-supply-chain-planning-d8366be5-c7af-4298-948f-23db856c83a6": {
+      "level": 7,
+      "explainer": "generative-ai-for-supply-chain-planning",
       "explainer_text": {
-        "headline": "A proposed freight lane would carry containers between cities on automated electric shuttles, with no drivers.",
-        "caption": "Cargo could move day and night, and Japan's proposed Autoflow-Road targets partial operation in the mid-2030s."
+        "headline": "A language model reads separate logistics data streams together and writes out what a planner can use.",
+        "caption": "Forecasts, risk assessments and procurement drafts can arrive faster, though fully autonomous operation still needs more work."
       },
       "description": [
-        "A freight conveyor corridor carries cargo on belts, linear-motor tracks or self-driving pallet shuttles, kept separate from other traffic. The route can be enclosed, run along a highway median or pass through tunnels. Pallets or containers travel between places such as seaports, factories and inland rail terminals.",
-        "Such corridors take heavy, repetitive cargo flows off public roads and can run day and night with electric power. The design is limited to fixed routes on reserved land and works best with standard container formats."
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
+        "A language model takes in historical records, supplier messages, market trends and sensor feeds from across the supply chain. It looks for patterns in these streams and writes out what it finds, such as a demand forecast or a risk assessment. Planners can also ask it questions in ordinary language, for example about inventory.",
+        "The system helps planners compare scenarios, draft procurement documents and decide when to replenish stock. During a disruption, it assesses the likely impact and proposes ways to reduce the damage."
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1997",
-          "event": "The Dutch OLS-ASH project designed a highly automated underground freight system: 16 to 25 km of tubes, 200 to 400 AGVs, linking Schiphol Airport, Aalsmeer and Hoofddorp. Simulation design work ran from 1997.",
-          "confidence": "low",
+          "level": 3,
+          "reached_on": "2018-01-10",
+          "event": "Amazon India and IISc researchers trained a GAN on real e-commerce orders to generate plausible new orders, and used the generated orders to estimate seasonal demand for new products.",
+          "confidence": "medium",
           "source": {
-            "url": "https://ideas.repec.org/a/inm/orinte/v32y2002i4p1-19.html",
-            "title": "Using Simulation to Design an Automated Underground System for Transporting Freight Around Schiphol Airport"
+            "url": "https://ar5iv.labs.arxiv.org/html/1801.03244",
+            "title": null
           }
         },
         {
           "level": 4,
-          "reached_on": "2001",
-          "event": "TU Delft researchers report testing the event-based logistic control for the Schiphol underground freight system with simulation, scale models and equipment prototypes, and say it performed well.",
+          "reached_on": "2020-02-28",
+          "event": "Zhao and You combined a GAN that learns demand distributions from historical data with a chance-constrained optimization model, and ran the joined system on a biofuel supply chain case study in Illinois.",
           "confidence": "medium",
           "source": {
-            "url": "https://manuscript.isc.ac/Inventory/49/1751933.htm",
-            "title": "Logistic control for fully automated large scale freight transport systems: event based control for the underground logistic system Schiphol (IEEE ITSC 2001)"
+            "url": "https://arxiv.org/abs/2002.12486",
+            "title": "Distributionally Robust Chance Constrained Programming with Generative Adversarial Networks (GANs)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2023-03-16",
+          "event": "Microsoft launched Copilot in Microsoft Supply Chain Center as a preview (free trial and waitlist). It uses generative AI to draft contextual emails to suppliers about disruptions.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it/2023/03/16/optimizing-supply-chain-performance-through-collaboration-using-generative-ai/",
+            "title": "Optimizing supply chain performance through collaboration using generative AI"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2024-06-18",
+          "event": "National Instruments took part in the beta of Kinaxis Maestro's generative AI intelligent assistant and reported large time savings, before launch.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.kinaxis.com/en/node/4535",
+            "title": "Kinaxis press release introducing Maestro (generative AI assistant)"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Generalizing AI explores how a new category of AI—spurred on by foundation models and large language models—is becoming table stakes for any business operating in tomorrow’s market.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Foundation models and generative AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2023-003"
+        },
+        {
+          "year": 2025,
+          "statement": "As gen AI becomes central to enterprise tech, development costs plummet, new systems abound, and digital agents gain autonomy—transforming applications as we know them.",
+          "verdict": null,
+          "about": {
+            "title": "Generative AI in enterprise systems and AI agents",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2025-001"
+        }
       ]
+    }
+  },
+  "compare_finding": {
+    "text": "Antwerp-Bruges, Hamburg and Jebel Ali receive more ships than in 2019, with less cargo on each.",
+    "line": "Cargo per ship call",
+    "since": 2019,
+    "share": false,
+    "maps": {
+      "netherlands-port-of-rotterdam": {
+        "from": 15.917,
+        "to": 15.644
+      },
+      "belgium-antwerp-bruges": {
+        "from": 14.695,
+        "to": 12.705
+      },
+      "germany-hamburg": {
+        "from": 19.98,
+        "to": 14.593
+      },
+      "singapore-port": {
+        "from": 4.53,
+        "to": 4.66
+      },
+      "uae-jebel-ali": {
+        "from": 34.827,
+        "to": 25.327
+      }
     }
   }
 }
