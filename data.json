@@ -817,7 +817,188 @@
         "source": "public_pages"
       }
     ],
-    "links": []
+    "links": [
+      {
+        "to": "dept-terminals",
+        "kind": "offered_by",
+        "from": "off-containers"
+      },
+      {
+        "to": "loc-terminals-1-4",
+        "kind": "uses",
+        "from": "off-containers"
+      },
+      {
+        "to": "cus-lines",
+        "kind": "serves",
+        "from": "off-containers"
+      },
+      {
+        "to": "ch-feeder",
+        "kind": "sells_through",
+        "from": "off-containers"
+      },
+      {
+        "to": "cap-automation",
+        "kind": "made_with",
+        "from": "off-containers"
+      },
+      {
+        "to": "dept-terminals",
+        "kind": "offered_by",
+        "from": "off-breakbulk"
+      },
+      {
+        "to": "loc-general-cargo",
+        "kind": "uses",
+        "from": "off-breakbulk"
+      },
+      {
+        "to": "dept-terminals",
+        "kind": "offered_by",
+        "from": "off-roro"
+      },
+      {
+        "to": "loc-general-cargo",
+        "kind": "uses",
+        "from": "off-roro"
+      },
+      {
+        "to": "cus-regional-importers",
+        "kind": "serves",
+        "from": "off-roro"
+      },
+      {
+        "to": "dept-parks-zones",
+        "kind": "offered_by",
+        "from": "off-freezone-leases"
+      },
+      {
+        "to": "loc-jafza",
+        "kind": "uses",
+        "from": "off-freezone-leases"
+      },
+      {
+        "to": "cus-jafza-tenants",
+        "kind": "serves",
+        "from": "off-freezone-leases"
+      },
+      {
+        "to": "dept-logistics",
+        "kind": "offered_by",
+        "from": "off-multimodal"
+      },
+      {
+        "to": "loc-fujairah-gateway",
+        "kind": "uses",
+        "from": "off-multimodal"
+      },
+      {
+        "to": "ch-etihad-rail",
+        "kind": "sells_through",
+        "from": "off-multimodal"
+      },
+      {
+        "to": "ch-sea-air-dwc",
+        "kind": "sells_through",
+        "from": "off-multimodal"
+      },
+      {
+        "to": "cus-shippers",
+        "kind": "serves",
+        "from": "off-multimodal"
+      },
+      {
+        "to": "proc-bonded-corridor-transfer",
+        "kind": "made_with",
+        "from": "off-multimodal"
+      },
+      {
+        "to": "cap-corridor-orch",
+        "kind": "made_with",
+        "from": "off-multimodal"
+      },
+      {
+        "to": "sys-dubai-trade",
+        "kind": "uses",
+        "from": "ch-dubai-trade"
+      },
+      {
+        "to": "cus-shippers",
+        "kind": "serves",
+        "from": "ch-dubai-trade"
+      },
+      {
+        "to": "sys-rail-terminal",
+        "kind": "uses",
+        "from": "ch-etihad-rail"
+      },
+      {
+        "to": "ply-etihad-rail",
+        "kind": "delivers_with",
+        "from": "ch-etihad-rail"
+      },
+      {
+        "to": "sys-boxbay",
+        "kind": "uses",
+        "from": "cap-automation"
+      },
+      {
+        "to": "sys-power-solar",
+        "kind": "uses",
+        "from": "loc-terminals-1-4"
+      },
+      {
+        "to": "dept-sustainability",
+        "kind": "delivers_with",
+        "from": "sys-power-solar"
+      },
+      {
+        "to": "ply-dubai-world",
+        "kind": "owned_by",
+        "from": "dp-world-gcc"
+      },
+      {
+        "to": "ply-dubai-customs",
+        "kind": "constrained_by",
+        "from": "proc-bonded-corridor-transfer"
+      },
+      {
+        "to": "ply-east-coast-ports",
+        "kind": "delivers_with",
+        "from": "proc-bonded-corridor-transfer"
+      },
+      {
+        "to": "off-containers",
+        "kind": "affects",
+        "from": "ctx-hormuz-security"
+      },
+      {
+        "to": "cus-lines",
+        "kind": "affects",
+        "from": "ctx-hormuz-security"
+      },
+      {
+        "to": "dept-sustainability",
+        "kind": "affects",
+        "from": "ctx-uae-netzero"
+      },
+      {
+        "to": "sys-dubai-trade",
+        "kind": "affects",
+        "from": "ctx-maritime-aci"
+      },
+      {
+        "to": "ch-dubai-trade",
+        "kind": "affects",
+        "from": "ctx-maritime-aci"
+      },
+      {
+        "to": "dp-world-gcc",
+        "kind": "affects",
+        "from": "ctx-imec"
+      }
+    ]
   },
   "doc_links": [],
   "starlings_live": null,
@@ -1612,6 +1793,7 @@
       "node_id": "dp-world-gcc",
       "as_of": "2025-12-31",
       "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=portid%3D%27port744%27&groupByFieldsForStatistics=year&outStatistics=%5B%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22portcalls%22%2C%22outStatisticFieldName%22%3A%22portcalls_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22import%22%2C%22outStatisticFieldName%22%3A%22import_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22export%22%2C%22outStatisticFieldName%22%3A%22export_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22import%2Bexport%22%2C%22outStatisticFieldName%22%3A%22import_export_sum%22%7D%5D&orderByFields=year&f=json",
+      "refresh_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=portid%3D%27port744%27&groupByFieldsForStatistics=year&outStatistics=%5B%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22portcalls%22%2C%22outStatisticFieldName%22%3A%22portcalls_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22import%22%2C%22outStatisticFieldName%22%3A%22import_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22export%22%2C%22outStatisticFieldName%22%3A%22export_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22import%2Bexport%22%2C%22outStatisticFieldName%22%3A%22import_export_sum%22%7D%5D&orderByFields=year&f=json",
       "visibility": "public",
       "note": "Yearly sum of the daily IMF PortWatch estimates for this port (query of the open data file). Port calls of cargo and tanker ships seen in AIS data."
     },
@@ -1703,6 +1885,7 @@
       "node_id": "dp-world-gcc",
       "as_of": "2025-12-31",
       "source": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=portid%3D%27port744%27&groupByFieldsForStatistics=year&outStatistics=%5B%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22portcalls%22%2C%22outStatisticFieldName%22%3A%22portcalls_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22import%22%2C%22outStatisticFieldName%22%3A%22import_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22export%22%2C%22outStatisticFieldName%22%3A%22export_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22import%2Bexport%22%2C%22outStatisticFieldName%22%3A%22import_export_sum%22%7D%5D&orderByFields=year&f=json",
+      "refresh_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query?where=portid%3D%27port744%27&groupByFieldsForStatistics=year&outStatistics=%5B%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22portcalls%22%2C%22outStatisticFieldName%22%3A%22portcalls_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22import%22%2C%22outStatisticFieldName%22%3A%22import_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22export%22%2C%22outStatisticFieldName%22%3A%22export_sum%22%7D%2C%7B%22statisticType%22%3A%22sum%22%2C%22onStatisticField%22%3A%22import%2Bexport%22%2C%22outStatisticFieldName%22%3A%22import_export_sum%22%7D%5D&orderByFields=year&f=json",
       "visibility": "public",
       "note": "Yearly sum of the daily IMF PortWatch estimates for this port (query of the open data file). Import plus export tonnes, estimated from ship movements."
     }
@@ -3443,7 +3626,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-31T09:55:47.820Z",
+  "built_at": "2027-01-01T13:20:43.372Z",
   "implications": [
     {
       "id": "imp-20261230-unidentified-projectile-reportedly-strikes-vehic",
@@ -3933,7 +4116,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:uae-jebel-ali",
-    "checked_at": "2026-12-31T09:55:47.763Z",
+    "checked_at": "2027-01-01T13:20:43.300Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -4090,53 +4273,13 @@
           }
         },
         {
-          "level": 2,
-          "reached_on": "1996-11-07",
-          "event": "Fujitsu files a Japanese patent application (JP 8-295499) for a neural-network demand forecasting method that trains several models on POS sales history and picks the best one.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US6032125",
-            "title": "US6032125A - Demand forecasting method, demand forecasting system, and recording medium"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1997",
-          "event": "Thiesing and Vornberger (University of Osnabrück) report back-propagation neural networks forecasting weekly supermarket item demand, using prices, advertising and holidays, and beating two conventional methods.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.sciweavers.org/node/174803",
-            "title": "Forecasting Sales Using Neural Networks"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1997",
-          "event": "The same neural-network sales forecasting system is installed as a prototype at the headquarters of a German supermarket company to support expected-sales estimates.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.sciweavers.org/node/174803",
-            "title": "Forecasting Sales Using Neural Networks"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2008-05-19",
-          "event": "Otto (German mail-order and online retailer) reports it has tested NeuroBayes neural-network sales forecasting for 18 months within its own company, with forecast accuracy up over 30% for catalogue and over 50% for online sales.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.textilwirtschaft.de/fashion-management/otto-will-artikel-absatz-prognosen-revolutionieren-62784",
-            "title": "Otto will Artikel-Absatz-Prognosen revolutionieren"
-          }
-        },
-        {
           "level": 8,
-          "reached_on": "2019-08-22",
-          "event": "AWS makes Amazon Forecast, an ML time-series forecasting service, generally available.",
-          "confidence": "low",
+          "reached_on": "1996-03",
+          "event": "HNC Software reports that SkuPLAN, its demand forecasting product for retailers, contributed to growth in software license revenue in the first quarter of 1996. HNC's annual report for 1996 says SkuPLAN uses neural-network and statistical methods.",
+          "confidence": "medium",
           "source": {
-            "url": "https://aws.amazon.com/about-aws/whats-new/2019/08/amazon-forecast-now-generally-available/",
-            "title": "Amazon Forecast now generally available"
+            "url": "https://www.sec.gov/Archives/edgar/data/945093/0000936392-96-000179.txt",
+            "title": "HNC Software Inc. Form 10-Q for the quarter ended March 31, 1996"
           }
         }
       ],
@@ -4649,23 +4792,13 @@
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1998-07",
-          "event": "Swaminathan, Smith and Sadeh published a multi-agent framework for modeling supply chain dynamics (reusable agent types, control elements, interaction protocols). It was a design for simulation and decision support.",
-          "confidence": "low",
-          "source": {
-            "url": "https://publications.ri.cmu.edu/modeling-supply-chain-dynamics-a-multiagent-approach",
-            "title": "Modeling Supply Chain Dynamics: A Multiagent Approach"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "2003-08",
-          "event": "First Trading Agent Competition for Supply Chain Management (IJCAI, Acapulco). Six autonomous software agents each bought components, scheduled PC assembly and sold to customers in a simulated supply chain. Agents were ranked by profit over 220 simulated days.",
+          "reached_on": "1993",
+          "event": "Tuomas Sandholm reported TRACONET, a distributed system in which agents for the dispatch centres of different transport companies automatically coordinated vehicle routing by bidding for deliveries, with test results on real data.",
           "confidence": "medium",
           "source": {
-            "url": "https://sigecom.hosting.acm.org/exchanges/volume_4/4.3-note.html",
-            "title": "SIGecom Exchanges Vol. 4.3, editor's note on the TAC SCM 2003 papers"
+            "url": "https://mlanthology.org/aaai/1993/sandholm1993aaai-implementation",
+            "title": "An Implementation of the Contract Net Protocol Based on Marginal Cost Calculations (AAAI 1993)"
           }
         },
         {
@@ -5567,33 +5700,13 @@
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1985",
-          "event": "Chatila and Laumond proposed principles for a mobile robot to build a consistent world model and locate itself despite sensor uncertainty, choosing its own landmarks while exploring (HILARE robot).",
+          "level": 3,
+          "reached_on": "1969",
+          "event": "SRI published a film of experiments with Shakey, a mobile robot that carried a TV camera and other sensors and planned its own actions.",
           "confidence": "low",
           "source": {
-            "url": "https://doi.org/10.1109/ROBOT.1985.1087373",
-            "title": "Position referencing and consistent world modeling for mobile robots"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1986",
-          "event": "Smith and Cheeseman published 'On the Representation and Estimation of Spatial Uncertainty', the seminal work behind SLAM for mobile robots that map and localize.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1991",
-          "event": "Leonard and Durrant-Whyte reported simultaneous map building and localization for an autonomous mobile robot (IROS 1991).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
-            "title": "Simultaneous localization and mapping"
+            "url": "https://en.wikipedia.org/wiki/Shakey_the_robot",
+            "title": "Shakey the robot"
           }
         },
         {
@@ -5677,6 +5790,116 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Resilient receivers defend weak satellite signals against jamming, which blocks them with noise, and spoofing, which fakes them to give a wrong position or time. Antennas with multiple elements steer away from interference, while receivers check that signals are authentic. Crews and onboard systems can fall back on inertial sensors, radar and ground radio beacons.",
         "The goal is safe navigation when satellite signals alone cannot be trusted. Signal authentication does not stop jamming, and it protects only the signals that carry it."
+      ],
+      "history": [
+        {
+          "level": 4,
+          "reached_on": "1984",
+          "event": "Plessey built the PA 9800, a GPS anti-jam unit, at Roke Manor.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.gpsworld.com/anti-jam-technology-demystifying-the-crpa/",
+            "title": "Anti-jam technology: Demystifying the CRPA"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1985",
+          "event": "The Plessey PA 9800 GPS anti-jam unit was tested at the US Army's Yuma Proving Ground in Arizona.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.gpsworld.com/anti-jam-technology-demystifying-the-crpa/",
+            "title": "Anti-jam technology: Demystifying the CRPA"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2013",
+          "event": "The UK General Lighthouse Authorities and the ACCSEAS project showed a prototype resilient navigation system aboard THV Galatea that switched to eLoran when GPS was jammed.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.rivieramm.com/news-content-hub/automatic-back-up-for-gps-demonstrated-in-jamming-trial-40843",
+            "title": "Automatic back-up for GPS demonstrated in jamming trial"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2019-01-07",
+          "event": "Regulus Cyber announced that its spoofing protection was available in the Pyramid GNSS receiver, aimed at markets including aviation and maritime.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://prnewswire.com/news-releases/regulus-cyber-solves-the-cross-industry-threat-of-gnss-gps-spoofing-attacks-by-miniaturizing-its-anti-spoofing-technology-and-introducing-it-to-the-mass-market-300773063.html",
+            "title": "Regulus Cyber Solves the Cross-Industry Threat of GNSS (GPS) Spoofing Attacks"
+          }
+        }
+      ]
+    },
+    "tech:generative-ai-for-supply-chain-planning-d8366be5-c7af-4298-948f-23db856c83a6": {
+      "level": 7,
+      "explainer": "generative-ai-for-supply-chain-planning",
+      "explainer_text": {
+        "headline": "A language model reads separate logistics data streams together and writes out what a planner can use.",
+        "caption": "Forecasts, risk assessments and procurement drafts can arrive faster, though fully autonomous operation still needs more work."
+      },
+      "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
+        "A language model takes in historical records, supplier messages, market trends and sensor feeds from across the supply chain. It looks for patterns in these streams and writes out what it finds, such as a demand forecast or a risk assessment. Planners can also ask it questions in ordinary language, for example about inventory.",
+        "The system helps planners compare scenarios, draft procurement documents and decide when to replenish stock. During a disruption, it assesses the likely impact and proposes ways to reduce the damage."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2022-02-24",
+          "event": "Jackson and Saenz reported that GPT-3 Codex turned verbal descriptions into executable simulations, including a single-product inventory-control system with random demand and replenishment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/html/2202.12107v1",
+            "title": "From Natural Language to Simulations: Applying GPT-3 Codex to Automate Simulation Modeling of Logistics Systems"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2023-03-16",
+          "event": "Microsoft launched Copilot in Microsoft Supply Chain Center as a preview (free trial and waitlist). It uses generative AI to draft contextual emails to suppliers about disruptions.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it/2023/03/16/optimizing-supply-chain-performance-through-collaboration-using-generative-ai/",
+            "title": "Optimizing supply chain performance through collaboration using generative AI"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2024-06-18",
+          "event": "National Instruments took part in the beta of Kinaxis Maestro's generative AI intelligent assistant and reported large time savings, before launch.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.kinaxis.com/en/node/4535",
+            "title": "Kinaxis press release introducing Maestro (generative AI assistant)"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Generalizing AI explores how a new category of AI—spurred on by foundation models and large language models—is becoming table stakes for any business operating in tomorrow’s market.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Foundation models and generative AI",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2023-003"
+        },
+        {
+          "year": 2025,
+          "statement": "As gen AI becomes central to enterprise tech, development costs plummet, new systems abound, and digital agents gain autonomy—transforming applications as we know them.",
+          "verdict": null,
+          "about": {
+            "title": "Generative AI in enterprise systems and AI agents",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2025-001"
+        }
       ]
     },
     "tech:automated-freight-conveyor-corridor-88f87ded-f15b-448e-adbd-1b16a6351fda": {
@@ -5801,84 +6024,6 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-363"
-        }
-      ]
-    },
-    "tech:generative-ai-for-supply-chain-planning-d8366be5-c7af-4298-948f-23db856c83a6": {
-      "level": 7,
-      "explainer": "generative-ai-for-supply-chain-planning",
-      "explainer_text": {
-        "headline": "A language model reads separate logistics data streams together and writes out what a planner can use.",
-        "caption": "Forecasts, risk assessments and procurement drafts can arrive faster, though fully autonomous operation still needs more work."
-      },
-      "description": [
-        "A prototype works in real conditions.",
-        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
-        "A language model takes in historical records, supplier messages, market trends and sensor feeds from across the supply chain. It looks for patterns in these streams and writes out what it finds, such as a demand forecast or a risk assessment. Planners can also ask it questions in ordinary language, for example about inventory.",
-        "The system helps planners compare scenarios, draft procurement documents and decide when to replenish stock. During a disruption, it assesses the likely impact and proposes ways to reduce the damage."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "2018-01-10",
-          "event": "Amazon India and IISc researchers trained a GAN on real e-commerce orders to generate plausible new orders, and used the generated orders to estimate seasonal demand for new products.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ar5iv.labs.arxiv.org/html/1801.03244",
-            "title": null
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2020-02-28",
-          "event": "Zhao and You combined a GAN that learns demand distributions from historical data with a chance-constrained optimization model, and ran the joined system on a biofuel supply chain case study in Illinois.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://arxiv.org/abs/2002.12486",
-            "title": "Distributionally Robust Chance Constrained Programming with Generative Adversarial Networks (GANs)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2023-03-16",
-          "event": "Microsoft launched Copilot in Microsoft Supply Chain Center as a preview (free trial and waitlist). It uses generative AI to draft contextual emails to suppliers about disruptions.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.microsoft.com/en-us/dynamics-365/blog/it/2023/03/16/optimizing-supply-chain-performance-through-collaboration-using-generative-ai/",
-            "title": "Optimizing supply chain performance through collaboration using generative AI"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2024-06-18",
-          "event": "National Instruments took part in the beta of Kinaxis Maestro's generative AI intelligent assistant and reported large time savings, before launch.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.kinaxis.com/en/node/4535",
-            "title": "Kinaxis press release introducing Maestro (generative AI assistant)"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Generalizing AI explores how a new category of AI—spurred on by foundation models and large language models—is becoming table stakes for any business operating in tomorrow’s market.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Foundation models and generative AI",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2023-003"
-        },
-        {
-          "year": 2025,
-          "statement": "As gen AI becomes central to enterprise tech, development costs plummet, new systems abound, and digital agents gain autonomy—transforming applications as we know them.",
-          "verdict": null,
-          "about": {
-            "title": "Generative AI in enterprise systems and AI agents",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2025-001"
         }
       ]
     }
